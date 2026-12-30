@@ -1,0 +1,79 @@
+name: Monitor de noticias del ascenso
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/monitor-ascenso.yml'
+permissions:
+  contents: write
+concurrency:
+  group: monitor-ascenso
+  cancel-in-progress: false
+jobs:
+  titulares:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relevar titulares públicos
+        run: |
+          node <<'NODE'
+          const fmSources = ['/', ...['primera-nacional','primera-b','primera-c','promocional-amateur','federal-a','regional-amateur'].map((name,i)=>'/categoria/'+name+'/'+(i+1))]
+          const fmHost = 'https://www.soloascenso.com.ar'
+          function fmNews(html){
+           const titles=new Map()
+           let valid=0
+           for(const [,href,body] of html.matchAll(/<a\b[^>]*?\bhref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+            let url
+            try{url=new URL(href,fmHost)}catch{continue}
+            const match=url.pathname.match(/^\/notas\/([\w-]+)\/[\w-]+\/(\d+)\/?$/)
+            if(url.origin!==fmHost||!match)continue
+            const title=body.replace(/<[^>]*>/g,' ').replace(/&(?:amp|nbsp|quot|#39|[aeiou]acute|ntilde);/gi,k=>({'&amp;':'&','&nbsp;':' ','&quot;':'"','&#39;':"'",'&ntilde;':'�'}[k]||k[1].normalize('NFD').concat('\u0301').normalize('NFC'))).replace(/\s+/g,' ').trim().slice(0,260)
+            if(title.length<10)continue
+            valid++
+            const norm=title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+            const tags=[['Alta',/refuerz|incorpor|caras? nuevas?|fichaj|se suma|llego|regres|se incorpor|nuevo dt|volvio|contratacion|firmo/],['Baja',/\bbajas?\b|salida|se fue|desvincul|no (?:seguira|continuara|sigue)|despid|rescin|dejo el club|se va\b/],['Renovaci�n',/renov|continuidad|(?<!no )\b(?:seguira|continuara)\b/],['Pr�stamo',/presta[m]|cesion|cedido/],['Versi�n',/sondeo|interes|negocia|podria|van por|en la mira/]].filter(([,re])=>re.test(norm)).map(([tag])=>tag)
+            if(tags.length) titles.set(match[2],{id:match[2],club:match[1].replaceAll('-',' '),title,tags:tags.join(' � '),link:fmHost+url.pathname})
+           }
+           if(!valid) throw Error('Sin titulares reconocibles')
+           return [...titles.values()]
+          }
+          
+          const fs = require('node:fs')
+          const file = 'monitor-publico/noticias.json'
+          const older = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file,'utf8')) : {news:[]}
+          const archive = new Map(older.news.map(x=>[x.id,x]))
+          const checks = {}
+          async function run(){
+           for (const path of fmSources) {
+            try {
+             const response = await fetch(fmHost+path,{signal:AbortSignal.timeout(12000),redirect:'error'})
+             if (!response.ok) throw Error('HTTP '+response.status)
+             const items=fmNews(await response.text())
+             for (const item of items) {
+              const old=archive.get(item.id)
+              archive.set(item.id,{...item,detected:old?.detected||Date.now()})
+             }
+             checks[path]=items.length
+            }catch(e){checks[path]=null; console.warn(path,e.message)}
+           }
+           if (!Object.values(checks).some(n=>n!==null)) throw Error('Sin fuente válida')
+           const news=[...archive.values()].sort((a,b)=>b.detected-a.detected).slice(0,600)
+           if(JSON.stringify([news,checks])===JSON.stringify([older.news,older.checks])) return
+          fs.mkdirSync('monitor-publico',{recursive:true})
+           fs.writeFileSync(file,JSON.stringify({updated:Date.now(),checks,news},null,2)+'\n')
+          }
+          run().catch(e=>{console.error(e);process.exitCode=1})
+          
+          NODE
+      - name: Guardar índice público
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- monitor-publico/noticias.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Actualizar índice de noticias del ascenso' -- monitor-publico/noticias.json
+          git push origin HEAD:main
