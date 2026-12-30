@@ -12,14 +12,18 @@ permissions:
   contents: write
 concurrency:
   group: monitor-ascenso
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 jobs:
   titulares:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          package-manager-cache: false
       - name: Relevar titulares públicos
         run: |
           node monitor-publico/collect.cjs
