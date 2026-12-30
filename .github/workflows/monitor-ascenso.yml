@@ -12,7 +12,7 @@ permissions:
   contents: write
 concurrency:
   group: monitor-ascenso
-  cancel-in-progress: ${{ github.event_name == 'push' }}
+  cancel-in-progress: false
 jobs:
   titulares:
     if: github.ref == 'refs/heads/main'
@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-node@v5
         with:
           node-version: 24
