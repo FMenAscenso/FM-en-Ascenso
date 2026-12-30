@@ -333,7 +333,8 @@
   },
   {
     "club": "Gimnasia (Chivilcoy)",
-    "x": "ClubGimnasiaCh"
+    "x": "ClubGimnasiaCh",
+    "instagram": "clubgimnasiach"
   },
   {
     "club": "Argentino de Rosario",
@@ -342,5 +343,9 @@
   {
     "club": "Sol de América (Formosa)",
     "youtube": "UChT61qODA3_VBh6cNUnckfQ"
+  },
+  {
+    "club": "Almagro",
+    "instagram": "clubalmagro1911"
   }
 ]
