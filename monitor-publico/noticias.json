@@ -1,0 +1,464 @@
+{
+  "updated": 1798651643139,
+  "checks": {
+    "Carga inicial · Solo Ascenso": 12,
+    "GitHub Actions · primera ejecución pendiente": null,
+    "YouTube · pendiente": null
+  },
+  "accounts": [
+    {
+      "club": "Quilmes",
+      "instagram": "quilmesaclub",
+      "youtube": "UCFSZ8DPHla-DZ1amU_IufdQ"
+    },
+    {
+      "club": "Nueva Chicago",
+      "instagram": "nuevachicago",
+      "youtube": "UCJrYH0alMQ4x3qhc6_FFYOw"
+    },
+    {
+      "club": "Chacarita Juniors",
+      "instagram": "chacaoficial",
+      "youtube": "UC6bT5xkR_-5GVTpVZVHyUpA"
+    },
+    {
+      "club": "Ferro Carril Oeste",
+      "instagram": "ferrooficial",
+      "youtube": "UCiJK6gHC1wVPSb4sknDAsXg"
+    },
+    {
+      "club": "All Boys",
+      "instagram": "caallboysoficial",
+      "youtube": "UC_xkaGs84XHwYr1hB_B0xeQ"
+    },
+    {
+      "club": "Deportivo Morón",
+      "instagram": "depmoronoficial",
+      "youtube": "UCWp55BfJukbsWUWKXtWtzbg"
+    },
+    {
+      "club": "Almirante Brown",
+      "instagram": "clubalmirantebrown",
+      "x": "club_altebrown",
+      "youtube": "UCq7hZLCDeubccmuWReqUxsQ"
+    },
+    {
+      "club": "San Martín (Tucumán)",
+      "instagram": "casmoficialok"
+    },
+    {
+      "club": "Colón",
+      "instagram": "colonoficial"
+    },
+    {
+      "club": "Atlético de Rafaela",
+      "instagram": "atleticoderafaela",
+      "youtube": "UCd665FcLAfzqtP2tcWodSJQ"
+    },
+    {
+      "club": "Temperley",
+      "instagram": "temperleyok",
+      "youtube": "UCGyPnr13GNQU0HVeR7gnAzg"
+    },
+    {
+      "club": "Los Andes",
+      "instagram": "clublosandes",
+      "x": "clublosandes"
+    },
+    {
+      "club": "San Miguel",
+      "instagram": "oficial.casm"
+    },
+    {
+      "club": "Estudiantes (Caseros)",
+      "instagram": "caestudiantes",
+      "x": "EstudiantesOK"
+    },
+    {
+      "club": "Defensores de Belgrano",
+      "instagram": "defeweb"
+    },
+    {
+      "club": "Olimpo",
+      "instagram": "clubolimpooficial"
+    },
+    {
+      "club": "Aldosivi",
+      "instagram": "aldosivi_oficial",
+      "x": "clubaldosivi",
+      "youtube": "UC3KgCyfrHSjDd6Cq1tar_ZQ"
+    },
+    {
+      "club": "Excursionistas",
+      "instagram": "excursiooficial"
+    },
+    {
+      "club": "Brown (Adrogué)",
+      "instagram": "cabrown_adrogue"
+    },
+    {
+      "club": "Racing (Córdoba)",
+      "instagram": "clubaracing"
+    },
+    {
+      "club": "Estudiantes (Río Cuarto)",
+      "instagram": "estudiantesrio4"
+    },
+    {
+      "club": "Gimnasia (Jujuy)",
+      "instagram": "oficialgyejujuy",
+      "x": "OficialGyEJujuy",
+      "youtube": "UCnPgCi1JToSWYKCs-Hfw0UA"
+    },
+    {
+      "club": "Patronato",
+      "instagram": "clubpatronatooficial",
+      "youtube": "UCLmb_raMD2HlCQrdZgIS5gA"
+    },
+    {
+      "club": "San Martín (San Juan)",
+      "instagram": "casanmartinsj",
+      "x": "CASanMartinSJ"
+    },
+    {
+      "club": "Mitre (Santiago del Estero)",
+      "instagram": "clubamitre"
+    },
+    {
+      "club": "San Telmo",
+      "instagram": "clubsantelmo"
+    },
+    {
+      "club": "Deportivo Armenio",
+      "instagram": "deparmenio"
+    },
+    {
+      "club": "Cipolletti",
+      "instagram": "club.cipolletti",
+      "x": "ClubCipolletti"
+    },
+    {
+      "club": "Atlanta",
+      "instagram": "clubatlantaoficial",
+      "youtube": "UCHz9NxGJatlwQqs6Pz8KMDw"
+    },
+    {
+      "club": "Acassuso",
+      "instagram": "clubacassuso",
+      "youtube": "UCIhk7S21pTgJn_80AJnKD3Q"
+    },
+    {
+      "club": "Agropecuario",
+      "instagram": "clubagropecuario"
+    },
+    {
+      "club": "Central Norte",
+      "instagram": "cacnoficial"
+    },
+    {
+      "club": "Güemes",
+      "instagram": "clubaguemesok",
+      "youtube": "UCN5hbqk3XMnMliQqUSfnbBQ"
+    },
+    {
+      "club": "Deportivo Maipú",
+      "instagram": "club_deportivo_maipu"
+    },
+    {
+      "club": "Gimnasia y Tiro",
+      "instagram": "clubgytsalta"
+    },
+    {
+      "club": "Deportivo Riestra",
+      "instagram": "deportivoriestra.oficial"
+    },
+    {
+      "club": "Alvarado",
+      "instagram": "clubalvaoficial",
+      "x": "ClubAlvaOficial",
+      "youtube": "UCUlJUXzxMVnFmocgrnp6H3w"
+    },
+    {
+      "club": "Villa San Carlos",
+      "instagram": "villasancarlosoficial",
+      "youtube": "UCvMzltDJmkSSXDizfLg-lrg"
+    },
+    {
+      "club": "Comunicaciones",
+      "instagram": "clubcomunicaciones",
+      "youtube": "UCq5Q1lP9uf-7zIhJimLxLeA"
+    },
+    {
+      "club": "Ituzaingó",
+      "instagram": "ituzaingoprensa"
+    },
+    {
+      "club": "Deportivo Laferrere",
+      "instagram": "lafeoficial"
+    },
+    {
+      "club": "Douglas Haig",
+      "instagram": "clubdouglashaig"
+    },
+    {
+      "club": "Villa Dálmine",
+      "instagram": "villadalmineok"
+    },
+    {
+      "club": "Midland",
+      "instagram": "midland.oficial"
+    },
+    {
+      "club": "Defensores Unidos",
+      "instagram": "caduoficialok",
+      "x": "caduoficialok"
+    },
+    {
+      "club": "Colegiales",
+      "instagram": "cacolegiales",
+      "youtube": "UCH_O9lAwIDh45-4Uog3jCRQ"
+    },
+    {
+      "club": "San Martín (Burzaco)",
+      "instagram": "clubsanmartindeburzaco",
+      "youtube": "UCu6BNmPUBNqJZMvwwSmLCcg"
+    },
+    {
+      "club": "Sportivo Italiano",
+      "instagram": "spitaliano",
+      "youtube": "UCl-waV2KghBMM7N3T6v5o6A"
+    },
+    {
+      "club": "UAI Urquiza",
+      "instagram": "uaiurquiza"
+    },
+    {
+      "club": "Argentino de Merlo",
+      "instagram": "clubatleticoargentinodemerlo"
+    },
+    {
+      "club": "Deportivo Merlo",
+      "instagram": "csdeportivomerlo"
+    },
+    {
+      "club": "Dock Sud",
+      "instagram": "eldockeoficial"
+    },
+    {
+      "club": "Camioneros",
+      "instagram": "clubcamioneros",
+      "youtube": "UC1HNagX13x-w8NidhfzujCg"
+    },
+    {
+      "club": "San Martín (Formosa)",
+      "instagram": "sanmartinfsa"
+    },
+    {
+      "club": "Juventud Antoniana",
+      "instagram": "cjaoficial"
+    },
+    {
+      "club": "Sportivo Las Parejas",
+      "instagram": "sportivolasparejas"
+    },
+    {
+      "club": "9 de Julio (Rafaela)",
+      "instagram": "club9dejuliooficial"
+    },
+    {
+      "club": "Villa Mitre",
+      "instagram": "villamitrebb"
+    },
+    {
+      "club": "Germinal",
+      "instagram": "germinaloficial"
+    },
+    {
+      "club": "Guillermo Brown",
+      "instagram": "browndemadrynoficial"
+    },
+    {
+      "club": "Juventud Unida Universitario",
+      "instagram": "juve.oficial"
+    },
+    {
+      "club": "Huracán Las Heras",
+      "instagram": "clubhuracanlasheras"
+    },
+    {
+      "club": "Argentino (Monte Maíz)",
+      "instagram": "cdargentino",
+      "youtube": "UCCHQ7g53vunSVsEV1M1Ol7Q"
+    },
+    {
+      "club": "Atenas (Río Cuarto)",
+      "instagram": "clubatenasriocuarto"
+    },
+    {
+      "club": "Costa Brava",
+      "instagram": "clubatleticocostabrava"
+    },
+    {
+      "club": "Defensores (Villa Ramallo)",
+      "instagram": "defensoresvrllo"
+    },
+    {
+      "club": "Boca Unidos",
+      "instagram": "cabocaunidos"
+    },
+    {
+      "club": "Santamarina",
+      "instagram": "clubsantamarina"
+    },
+    {
+      "club": "Liniers",
+      "instagram": "csdliniersoficial"
+    },
+    {
+      "club": "Claypole",
+      "instagram": "caclaypole"
+    },
+    {
+      "club": "General Lamadrid",
+      "instagram": "clubgrallamadrid"
+    },
+    {
+      "club": "Lugano",
+      "instagram": "atleticolugano.oficial"
+    },
+    {
+      "club": "El Porvenir",
+      "instagram": "clubelporveniroficial"
+    },
+    {
+      "club": "Yupanqui",
+      "instagram": "clubyupanquioficial"
+    },
+    {
+      "club": "Defensores de Cambaceres",
+      "instagram": "cambaceres_oficial"
+    },
+    {
+      "club": "Gimnasia (Chivilcoy)",
+      "x": "ClubGimnasiaCh"
+    },
+    {
+      "club": "Argentino de Rosario",
+      "x": "CAArgentinoOK"
+    },
+    {
+      "club": "Sol de América (Formosa)",
+      "youtube": "UChT61qODA3_VBh6cNUnckfQ"
+    }
+  ],
+  "news": [
+    {
+      "id": "235561",
+      "source": "Solo Ascenso",
+      "club": "Deportivo Morón",
+      "title": "Walter Otta extendió su vínculo como entrenador",
+      "tags": "Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/deportivo-moron/walter-otta-renovo-contrato-y-seguira-siendo-el-dt-de-moron/235561",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235556",
+      "source": "Solo Ascenso",
+      "club": "Nueva Chicago",
+      "title": "El Torito incorporó jugadores para 2027",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/nueva-chicago/nueva-chicago-sigue-sumando-caras-nuevas-para-el-2027/235556",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235552",
+      "source": "Solo Ascenso",
+      "club": "Atlanta",
+      "title": "El Bohemio sumó tres caras nuevas y renovó dos contratos",
+      "tags": "Alta · Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/atlanta/primeros-tres-refuerzos-y-dos-renovaciones-claves-en-atlanta/235552",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235568",
+      "source": "Solo Ascenso",
+      "club": "Colegiales",
+      "title": "Salidas del plantel de Munro para la temporada 2027",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/colegiales/colegiales-tiene-varias-bajas-para-la-proxima-temporada/235568",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235567",
+      "source": "Solo Ascenso",
+      "club": "Gimnasia (Jujuy)",
+      "title": "El Lobo suma dos incorporaciones y mantiene a otro futbolista",
+      "tags": "Alta · Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/gimnasia-jujuy/dos-caras-nuevas-y-una-continuidad-en-gimnasia-de-jujuy/235567",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235566",
+      "source": "Solo Ascenso",
+      "club": "Acassuso",
+      "title": "Dos salidas del plantel de Acassuso",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/acassuso/acassuso-y-dos-bajas-de-mucho-peso-para-el-plantel-del-2027/235566",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235564",
+      "source": "Solo Ascenso",
+      "club": "Almagro",
+      "title": "El Tricolor anunció dos incorporaciones",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/almagro/almagro-confirmo-la-llegada-de-dos-jovenes-jugadores/235564",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235563",
+      "source": "Solo Ascenso",
+      "club": "Estudiantes (Caseros)",
+      "title": "Tres incorporaciones y una salida en Estudiantes",
+      "tags": "Alta · Baja",
+      "link": "https://www.soloascenso.com.ar/notas/estudiantes/estudiantes-sumo-tres-piezas-y-tuvo-una-baja-en-su-plantel/235563",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235562",
+      "source": "Solo Ascenso",
+      "club": "Flandria",
+      "title": "El Canario cerró su sexta incorporación",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/flandria/flandria-ya-cuenta-con-su-sexto-refuerzo-para-el-2027/235562",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235558",
+      "source": "Solo Ascenso",
+      "club": "Los Andes",
+      "title": "El Milrayitas incorporó a dos jugadores",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/los-andes/dos-caras-nuevas-se-suman-al-plantel-de-los-andes/235558",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235557",
+      "source": "Solo Ascenso",
+      "club": "Estrella del Sur",
+      "title": "El club de Alejandro Korn mantiene a cuatro futbolistas",
+      "tags": "Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/estrella-del-sur-alejandro-korn/estrella-del-sur-aseguro-la-continuidad-de-cuatro-jugadores/235557",
+      "detected": 1798651643139
+    },
+    {
+      "id": "235555",
+      "source": "Solo Ascenso",
+      "club": "Temperley",
+      "title": "El Gasolero acordó otra continuidad",
+      "tags": "Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/temperley/temperley-se-aseguro-una-continuidad-importante/235555",
+      "detected": 1798651643139
+    }
+  ]
+}
