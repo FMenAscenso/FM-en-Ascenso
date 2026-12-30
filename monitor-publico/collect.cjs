@@ -1,6 +1,6 @@
 const fmSources = ['/', ...['primera-nacional','primera-b','primera-c','promocional-amateur','federal-a','regional-amateur'].map((name,i)=>'/categoria/'+name+'/'+(i+1))]
 const fmHost = 'https://www.soloascenso.com.ar'
-const fmHalfHour = 1800000
+
 function fmNewsTitle(title){
   const norm=title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
   const tags=[['Alta',/bienvenid|refuerz|incorpor|caras? nuevas?|fichaj|se suma|llego|regres|se incorpor|nuevo dt|volvio|contratacion|firmo/],['Baja',/\bbajas?\b|salida|se fue|desvincul|no (?:seguira|continuara|sigue)|despid|rescin|dejo el club|se va\b/],['Renovación',/renov|continuidad|(?<!no )\b(?:seguira|continuara)\b/],['Préstamo',/presta[m]|cesion|cedido/],['Versión',/sondeo|interes|negocia|podria|van por|en la mira/]].filter(([,re])=>re.test(norm)).map(([tag])=>tag)
@@ -70,7 +70,7 @@ function youtube(xml,account){
   const title=clean(e.match(/<title>([\s\S]*?)<\/title>/)?.[1]||'').slice(0,210)
   if(!video||!(published>=now-45*86400000)||!title||!e.includes('<yt:channelId>'+account.youtube+'</yt:channelId>'))continue
   const tags=fmNewsTitle(title)
-  if(!tags)continue
+  if(!tags||/\b(?:programa|radio|en vivo|resumen)\b/i.test(title)&&!/refuerz|fichaj|renovaci|contrato/i.test(title))continue
   put({source:'YouTube',id:'yt:'+video,club:account.club,title,tags,link:'https://www.youtube.com/watch?v='+video})
   count++
  }
@@ -79,7 +79,42 @@ function youtube(xml,account){
 async function poll(key,url,parse){
  try{checks[key]=parse(await get(url))}catch(e){checks[key]=null; console.warn(key,e.message)}
 }
+
+const market=prev.market||{}
+function readMarket(html,path){
+ const lines=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'').replace(/<\/(?:div|p|li|h[1-6]|td|section)>|<br\b[^>]*>/gi,'\n').split('\n').map(x=>clean(x).replace(/&nbsp;/g,' ').trim()).filter(Boolean)
+ const groups=new Map()
+ let club=''
+ for(let i=1;i<lines.length;i++){
+  const label=lines[i].match(/^(ALTAS|BAJAS)\s*:\s*(.*)$/i)
+  if(!label)continue
+  const tags=label[1].toUpperCase()==='ALTAS'?'Alta':'Baja'
+  if(tags==='Alta')club=lines[i-1]
+  if(!club||club.length>85||/^(?:ALTAS|BAJAS)\s*:/i.test(club))continue
+  let value=label[2]
+  if(!value&&lines[i+1]&&!/^(?:ALTAS|BAJAS)\s*:/i.test(lines[i+1])&&/[.,)]$/.test(lines[i+1]))value=lines[i+1]
+  let depth=0,part=''
+  for(const c of value.replace(/\.$/,'')+','){
+   if(c==='(')depth++
+   if(c===')')depth=Math.max(0,depth-1)
+   if(c!==','||depth){part+=c;continue}
+   const title=part.trim();part=''
+   if(title.length<4||title.length>180||/^(?:sin |no hay|ningun|a confirmar)/i.test(title))continue
+   const id='market:'+path.split('/').pop()+':'+[club,tags,title].join(':').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w:]+/g,'-')
+   groups.set(id,{id,source:'Solo Ascenso',title,club,tags,link:fmHost+path})
+  }
+ }
+ if(groups.size<3)throw Error('Listado sin estructura reconocida')
+ const seen=new Set(market[path]||[])
+ if(seen.size)for(const [id,item] of groups)if(!seen.has(id))put(item)
+ market[path]=[...new Set([...seen,...groups.keys()])].slice(-4000)
+ return groups.size
+}
 async function run(){
+ for(const path of fmSources.slice(1,6)){
+  const url=path.replace('/categoria/','/mercado-de-pases/2027/')
+  await poll(url,fmHost+url,html=>readMarket(html,url))
+ }
  for(const path of fmSources) await poll(path,fmHost+path,html=>{
   const items=fmNews(html)
   for(const n of items)put({...n,source:'Solo Ascenso'})
@@ -100,8 +135,7 @@ async function run(){
  }
  if(todo.length)checks['Instagram y X · citas en Solo Ascenso']=failure?null:embedded
  const news=[...archive.values()].sort((a,b)=>b.detected-a.detected).slice(0,1200)
- const data={updated:now,checks,accounts,news,checked:[...checked].slice(-1400)}
- if(JSON.stringify({...data,updated:0})!==JSON.stringify({...prev,updated:0})||now-prev.updated>=6*3600000)
+ const data={market,updated:now,checks,accounts,news,checked:[...checked].slice(-1400)}
   fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n')
  if(!Object.values(checks).some(v=>v!==null))console.warn('Sin fuentes disponibles')
  console.log({checks,entries:news.length})
