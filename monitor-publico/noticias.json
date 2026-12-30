@@ -906,7 +906,15 @@
       "market:3:victoriano-arenas:baja:julian-garcia",
       "market:3:argentino-de-rosario:alta:joaquin-sosa",
       "market:3:argentino-de-rosario:alta:luciano-caceres",
-      "market:3:uai-urquiza:baja:ronit-ledesma"
+      "market:3:uai-urquiza:baja:ronit-ledesma",
+      "market:3:fenix:baja:diego-palacios-mena-leandro-n-alem-",
+      "market:3:leandro-n-alem:alta:gabriel-lazarte",
+      "market:3:leandro-n-alem:alta:diego-palacios-mena-fenix-",
+      "market:3:sportivo-barracas:alta:lucas-campana",
+      "market:3:sportivo-barracas:baja:agustin-titunik",
+      "market:3:sportivo-barracas:baja:jorge-rosas-quintero",
+      "market:3:sportivo-barracas:baja:rodrigo-sequeira",
+      "market:3:sportivo-barracas:baja:enzo-rodrigues"
     ],
     "/mercado-de-pases/2027/promocional-amateur/4": [
       "market:4:alumni-de-los-hornos:baja:carlos-maciel",
@@ -1119,44 +1127,44 @@
       "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-"
     ]
   },
-  "updated": 1798657242739,
+  "updated": 1798658174356,
   "checks": {
     "/mercado-de-pases/2027/primera-nacional/1": 409,
     "/mercado-de-pases/2027/primera-b/2": 236,
-    "/mercado-de-pases/2027/primera-c/3": 257,
+    "/mercado-de-pases/2027/primera-c/3": 265,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
     "/mercado-de-pases/2027/federal-a/5": 172,
-    "/": 39,
+    "/": 38,
     "/categoria/primera-nacional/1": 19,
     "/categoria/primera-b/2": 20,
-    "/categoria/primera-c/3": 26,
+    "/categoria/primera-c/3": 25,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Chacarita Juniors": 0,
-    "YouTube · Nueva Chicago": 2,
     "YouTube · Quilmes": 0,
+    "YouTube · Nueva Chicago": 2,
+    "YouTube · Chacarita Juniors": 0,
     "YouTube · Ferro Carril Oeste": 0,
     "YouTube · Deportivo Morón": 0,
     "YouTube · All Boys": 0,
-    "YouTube · Temperley": 0,
-    "YouTube · Atlético de Rafaela": 0,
     "YouTube · Almirante Brown": 0,
-    "YouTube · Aldosivi": 0,
-    "YouTube · Patronato": 0,
+    "YouTube · Atlético de Rafaela": 0,
+    "YouTube · Temperley": 0,
     "YouTube · Gimnasia (Jujuy)": 0,
+    "YouTube · Patronato": 0,
+    "YouTube · Aldosivi": 0,
     "YouTube · Acassuso": 0,
     "YouTube · Atlanta": 0,
     "YouTube · Güemes": 0,
-    "YouTube · Villa San Carlos": 0,
     "YouTube · Alvarado": 0,
+    "YouTube · Villa San Carlos": 0,
     "YouTube · Comunicaciones": 0,
-    "YouTube · San Martín (Burzaco)": 0,
     "YouTube · Colegiales": 0,
+    "YouTube · San Martín (Burzaco)": 0,
     "YouTube · Sportivo Italiano": 0,
-    "YouTube · Argentino (Monte Maíz)": 0,
-    "YouTube · Camioneros": 0,
     "YouTube · Sol de América (Formosa)": 0,
+    "YouTube · Camioneros": 0,
+    "YouTube · Argentino (Monte Maíz)": 0,
     "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
@@ -1511,6 +1519,78 @@
     }
   ],
   "news": [
+    {
+      "id": "market:3:fenix:baja:diego-palacios-mena-leandro-n-alem-",
+      "source": "Solo Ascenso",
+      "title": "Diego Palacios Mena (Leandro N. Alem)",
+      "club": "Fénix",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:leandro-n-alem:alta:gabriel-lazarte",
+      "source": "Solo Ascenso",
+      "title": "Gabriel Lazarte",
+      "club": "Leandro N. Alem",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:leandro-n-alem:alta:diego-palacios-mena-fenix-",
+      "source": "Solo Ascenso",
+      "title": "Diego Palacios Mena (Fénix)",
+      "club": "Leandro N. Alem",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:sportivo-barracas:alta:lucas-campana",
+      "source": "Solo Ascenso",
+      "title": "Lucas Campana",
+      "club": "Sportivo Barracas",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:sportivo-barracas:baja:agustin-titunik",
+      "source": "Solo Ascenso",
+      "title": "Agustín Titunik",
+      "club": "Sportivo Barracas",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:sportivo-barracas:baja:jorge-rosas-quintero",
+      "source": "Solo Ascenso",
+      "title": "Jorge Rosas Quintero",
+      "club": "Sportivo Barracas",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:sportivo-barracas:baja:rodrigo-sequeira",
+      "source": "Solo Ascenso",
+      "title": "Rodrigo Sequeira",
+      "club": "Sportivo Barracas",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
+    {
+      "id": "market:3:sportivo-barracas:baja:enzo-rodrigues",
+      "source": "Solo Ascenso",
+      "title": "Enzo Rodrigues",
+      "club": "Sportivo Barracas",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798658174356
+    },
     {
       "id": "market:1:estudiantes-rio-cuarto-:alta:inaki-larthirigoyen-san-telmo-",
       "source": "Solo Ascenso",
@@ -2476,6 +2556,26 @@
     "235528",
     "235526",
     "235524",
-    "235523"
-  ]
+    "235523",
+    "235522",
+    "235519",
+    "235517",
+    "235516",
+    "235514",
+    "235513",
+    "235512",
+    "235511",
+    "235509",
+    "235508",
+    "235507",
+    "235506",
+    "235505",
+    "235504"
+  ],
+  "run": {
+    "trigger": "push",
+    "id": "52821445868",
+    "completed": 1798658198980,
+    "sections": 12
+  }
 }
