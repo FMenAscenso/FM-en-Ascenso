@@ -32,7 +32,8 @@
   {
     "club": "Almirante Brown",
     "instagram": "clubalmirantebrown",
-    "x": "club_altebrown"
+    "x": "club_altebrown",
+    "youtube": "UCq7hZLCDeubccmuWReqUxsQ"
   },
   {
     "club": "San Martín (Tucumán)",
@@ -44,7 +45,8 @@
   },
   {
     "club": "Atlético de Rafaela",
-    "instagram": "atleticoderafaela"
+    "instagram": "atleticoderafaela",
+    "youtube": "UCd665FcLAfzqtP2tcWodSJQ"
   },
   {
     "club": "Temperley",
@@ -98,11 +100,13 @@
   {
     "club": "Gimnasia (Jujuy)",
     "instagram": "oficialgyejujuy",
-    "x": "OficialGyEJujuy"
+    "x": "OficialGyEJujuy",
+    "youtube": "UCnPgCi1JToSWYKCs-Hfw0UA"
   },
   {
     "club": "Patronato",
-    "instagram": "clubpatronatooficial"
+    "instagram": "clubpatronatooficial",
+    "youtube": "UCLmb_raMD2HlCQrdZgIS5gA"
   },
   {
     "club": "San Martín (San Juan)",
@@ -133,7 +137,8 @@
   },
   {
     "club": "Acassuso",
-    "instagram": "clubacassuso"
+    "instagram": "clubacassuso",
+    "youtube": "UCIhk7S21pTgJn_80AJnKD3Q"
   },
   {
     "club": "Agropecuario",
@@ -145,7 +150,8 @@
   },
   {
     "club": "Güemes",
-    "instagram": "clubaguemesok"
+    "instagram": "clubaguemesok",
+    "youtube": "UCN5hbqk3XMnMliQqUSfnbBQ"
   },
   {
     "club": "Deportivo Maipú",
@@ -162,15 +168,18 @@
   {
     "club": "Alvarado",
     "instagram": "clubalvaoficial",
-    "x": "ClubAlvaOficial"
+    "x": "ClubAlvaOficial",
+    "youtube": "UCUlJUXzxMVnFmocgrnp6H3w"
   },
   {
     "club": "Villa San Carlos",
-    "instagram": "villasancarlosoficial"
+    "instagram": "villasancarlosoficial",
+    "youtube": "UCvMzltDJmkSSXDizfLg-lrg"
   },
   {
     "club": "Comunicaciones",
-    "instagram": "clubcomunicaciones"
+    "instagram": "clubcomunicaciones",
+    "youtube": "UCq5Q1lP9uf-7zIhJimLxLeA"
   },
   {
     "club": "Ituzaingó",
@@ -199,15 +208,18 @@
   },
   {
     "club": "Colegiales",
-    "instagram": "cacolegiales"
+    "instagram": "cacolegiales",
+    "youtube": "UCH_O9lAwIDh45-4Uog3jCRQ"
   },
   {
     "club": "San Martín (Burzaco)",
-    "instagram": "clubsanmartindeburzaco"
+    "instagram": "clubsanmartindeburzaco",
+    "youtube": "UCu6BNmPUBNqJZMvwwSmLCcg"
   },
   {
     "club": "Sportivo Italiano",
-    "instagram": "spitaliano"
+    "instagram": "spitaliano",
+    "youtube": "UCl-waV2KghBMM7N3T6v5o6A"
   },
   {
     "club": "UAI Urquiza",
@@ -227,7 +239,8 @@
   },
   {
     "club": "Camioneros",
-    "instagram": "clubcamioneros"
+    "instagram": "clubcamioneros",
+    "youtube": "UC1HNagX13x-w8NidhfzujCg"
   },
   {
     "club": "San Martín (Formosa)",
@@ -267,7 +280,8 @@
   },
   {
     "club": "Argentino (Monte Maíz)",
-    "instagram": "cdargentino"
+    "instagram": "cdargentino",
+    "youtube": "UCCHQ7g53vunSVsEV1M1Ol7Q"
   },
   {
     "club": "Atenas (Río Cuarto)",
@@ -316,5 +330,17 @@
   {
     "club": "Defensores de Cambaceres",
     "instagram": "cambaceres_oficial"
+  },
+  {
+    "club": "Gimnasia (Chivilcoy)",
+    "x": "ClubGimnasiaCh"
+  },
+  {
+    "club": "Argentino de Rosario",
+    "x": "CAArgentinoOK"
+  },
+  {
+    "club": "Sol de América (Formosa)",
+    "youtube": "UChT61qODA3_VBh6cNUnckfQ"
   }
 ]
