@@ -1,7 +1,8 @@
 name: Monitor de noticias del ascenso
 on:
   schedule:
-    - cron: '12,42 * * * *'
+    # Cada franja empieza a :12 o :42. Los demás avisos recuperan demoras.
+    - cron: '2,12,22,32,42,52 * * * *'
   workflow_dispatch:
   push:
     paths:
@@ -26,10 +27,34 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
+      - name: Comprobar si la franja ya tiene una lectura válida
+        id: control
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs')
+          const path = 'monitor-publico/noticias.json'
+          const last = fs.existsSync(path) ? JSON.parse(fs.readFileSync(path,'utf8')) : {}
+          const slot = t => Math.floor((t - 720000) / 1800000)
+          const ready = Object.entries(last.checks || {}).some(([k,n]) => k.startsWith('/') && typeof n === 'number')
+          const skip = process.env.GITHUB_EVENT_NAME === 'schedule' && ready && slot(last.updated) === slot(Date.now())
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'skip='+skip+'\n')
+          console.log(skip ? 'Franja ya cubierta' : 'Iniciar lectura')
+          NODE
       - name: Relevar titulares públicos
+        if: steps.control.outputs.skip != 'true'
         run: |
           node monitor-publico/collect.cjs
+          node <<'NODE'
+          const fs = require('node:fs')
+          const path = 'monitor-publico/noticias.json'
+          const data = JSON.parse(fs.readFileSync(path, 'utf8'))
+          const valid = Object.keys(data.checks).filter(k=>k.startsWith('/') && data.checks[k] !== null)
+          if (!valid.length || Date.now()-data.updated>600000) throw Error('No hubo una revisión válida. Se conserva el índice anterior.')
+          data.run = {trigger:process.env.GITHUB_EVENT_NAME, id:process.env.GITHUB_RUN_ID, completed:Date.now(), sections:valid.length}
+          fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n')
+          NODE
       - name: Guardar índice público
+        if: steps.control.outputs.skip != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
