@@ -407,7 +407,9 @@
       "market:1:tristan-suarez:baja:renzo-conechny",
       "market:1:tristan-suarez:baja:fernando-alvarez",
       "market:1:tristan-suarez:baja:nehuen-kruger",
-      "market:1:tristan-suarez:baja:nicolas-del-priore-quilmes-"
+      "market:1:tristan-suarez:baja:nicolas-del-priore-quilmes-",
+      "market:1:estudiantes-rio-cuarto-:alta:inaki-larthirigoyen-san-telmo-",
+      "market:1:san-telmo:baja:inaki-larthirigoyen-estudiantes-rio-cuarto-"
     ],
     "/mercado-de-pases/2027/primera-b/2": [
       "market:2:acassuso:alta:bautista-carboni-defensores-unidos-",
@@ -644,7 +646,8 @@
       "market:2:villa-san-carlos:baja:kevin-pavia",
       "market:2:villa-san-carlos:baja:tomas-hornos",
       "market:2:villa-san-carlos:baja:zago-zegarra",
-      "market:2:villa-san-carlos:baja:rodrigo-salinas"
+      "market:2:villa-san-carlos:baja:rodrigo-salinas",
+      "market:2:sportivo-italiano:baja:facundo-gomez"
     ],
     "/mercado-de-pases/2027/primera-c/3": [
       "market:3:argentino-de-rosario:alta:alejo-fernandez-leones-fc-rosario-",
@@ -900,7 +903,10 @@
       "market:3:uai-urquiza:baja:luciano-arcuri",
       "market:3:victoriano-arenas:baja:fabian-monserrat-deportivo-espanol-",
       "market:3:victoriano-arenas:baja:nicolas-mamberti",
-      "market:3:victoriano-arenas:baja:julian-garcia"
+      "market:3:victoriano-arenas:baja:julian-garcia",
+      "market:3:argentino-de-rosario:alta:joaquin-sosa",
+      "market:3:argentino-de-rosario:alta:luciano-caceres",
+      "market:3:uai-urquiza:baja:ronit-ledesma"
     ],
     "/mercado-de-pases/2027/promocional-amateur/4": [
       "market:4:alumni-de-los-hornos:baja:carlos-maciel",
@@ -1113,32 +1119,32 @@
       "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-"
     ]
   },
-  "updated": 1798654063849,
+  "updated": 1798657242739,
   "checks": {
-    "/mercado-de-pases/2027/primera-nacional/1": 407,
-    "/mercado-de-pases/2027/primera-b/2": 235,
-    "/mercado-de-pases/2027/primera-c/3": 254,
+    "/mercado-de-pases/2027/primera-nacional/1": 409,
+    "/mercado-de-pases/2027/primera-b/2": 236,
+    "/mercado-de-pases/2027/primera-c/3": 257,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
     "/mercado-de-pases/2027/federal-a/5": 172,
-    "/": 38,
-    "/categoria/primera-nacional/1": 20,
+    "/": 39,
+    "/categoria/primera-nacional/1": 19,
     "/categoria/primera-b/2": 20,
     "/categoria/primera-c/3": 26,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
+    "YouTube · Chacarita Juniors": 0,
     "YouTube · Nueva Chicago": 2,
     "YouTube · Quilmes": 0,
-    "YouTube · Chacarita Juniors": 0,
-    "YouTube · All Boys": 0,
     "YouTube · Ferro Carril Oeste": 0,
     "YouTube · Deportivo Morón": 0,
+    "YouTube · All Boys": 0,
+    "YouTube · Temperley": 0,
     "YouTube · Atlético de Rafaela": 0,
     "YouTube · Almirante Brown": 0,
-    "YouTube · Temperley": 0,
-    "YouTube · Gimnasia (Jujuy)": 0,
     "YouTube · Aldosivi": 0,
     "YouTube · Patronato": 0,
+    "YouTube · Gimnasia (Jujuy)": 0,
     "YouTube · Acassuso": 0,
     "YouTube · Atlanta": 0,
     "YouTube · Güemes": 0,
@@ -1149,8 +1155,8 @@
     "YouTube · Colegiales": 0,
     "YouTube · Sportivo Italiano": 0,
     "YouTube · Argentino (Monte Maíz)": 0,
-    "YouTube · Sol de América (Formosa)": 0,
     "YouTube · Camioneros": 0,
+    "YouTube · Sol de América (Formosa)": 0,
     "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
@@ -1488,7 +1494,8 @@
     },
     {
       "club": "Gimnasia (Chivilcoy)",
-      "x": "ClubGimnasiaCh"
+      "x": "ClubGimnasiaCh",
+      "instagram": "clubgimnasiach"
     },
     {
       "club": "Argentino de Rosario",
@@ -1497,9 +1504,94 @@
     {
       "club": "Sol de América (Formosa)",
       "youtube": "UChT61qODA3_VBh6cNUnckfQ"
+    },
+    {
+      "club": "Almagro",
+      "instagram": "clubalmagro1911"
     }
   ],
   "news": [
+    {
+      "id": "market:1:estudiantes-rio-cuarto-:alta:inaki-larthirigoyen-san-telmo-",
+      "source": "Solo Ascenso",
+      "title": "Iñaki Larthirigoyen (San Telmo)",
+      "club": "Estudiantes (Río Cuarto)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798657242739
+    },
+    {
+      "id": "market:1:san-telmo:baja:inaki-larthirigoyen-estudiantes-rio-cuarto-",
+      "source": "Solo Ascenso",
+      "title": "Iñaki Larthirigoyen (Estudiantes (Río Cuarto))",
+      "club": "San Telmo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798657242739
+    },
+    {
+      "id": "market:2:sportivo-italiano:baja:facundo-gomez",
+      "source": "Solo Ascenso",
+      "title": "Facundo Gómez",
+      "club": "Sportivo Italiano",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798657242739
+    },
+    {
+      "id": "market:3:argentino-de-rosario:alta:joaquin-sosa",
+      "source": "Solo Ascenso",
+      "title": "Joaquín Sosa",
+      "club": "Argentino de Rosario",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798657242739
+    },
+    {
+      "id": "market:3:argentino-de-rosario:alta:luciano-caceres",
+      "source": "Solo Ascenso",
+      "title": "Luciano Cáceres",
+      "club": "Argentino de Rosario",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798657242739
+    },
+    {
+      "id": "market:3:uai-urquiza:baja:ronit-ledesma",
+      "source": "Solo Ascenso",
+      "title": "Ronit Ledesma",
+      "club": "UAI Urquiza",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798657242739
+    },
+    {
+      "id": "235573",
+      "club": "san telmo",
+      "title": "San Telmo cedió a préstamo a un delantero a otro club",
+      "tags": "Préstamo",
+      "link": "https://www.soloascenso.com.ar/notas/san-telmo/san-telmo-cedio-a-prestamo-a-un-delantero-a-otro-club/235573",
+      "source": "Solo Ascenso",
+      "detected": 1798657242739
+    },
+    {
+      "id": "235572",
+      "club": "argentino de rosario",
+      "title": "Cuatro refuerzos se sumaron a Argentino de Rosario",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/argentino-de-rosario/cuatro-refuerzos-se-sumaron-a-argentino-de-rosario/235572",
+      "source": "Solo Ascenso",
+      "detected": 1798657242739
+    },
+    {
+      "id": "235570",
+      "club": "uai urquiza",
+      "title": "UAI Urquiza presentó a sus primeros siete refuerzos",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/uai-urquiza/uai-urquiza-presento-a-sus-primeros-siete-refuerzos/235570",
+      "source": "Solo Ascenso",
+      "detected": 1798657242739
+    },
     {
       "id": "235548",
       "club": "deportivo moron",
@@ -2370,6 +2462,20 @@
     "235545",
     "235543",
     "235542",
-    "235541"
+    "235541",
+    "235573",
+    "235572",
+    "235570",
+    "235539",
+    "235538",
+    "235537",
+    "235536",
+    "235535",
+    "235534",
+    "235529",
+    "235528",
+    "235526",
+    "235524",
+    "235523"
   ]
 }
