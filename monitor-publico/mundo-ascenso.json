@@ -1,5 +1,5 @@
 {
-  "updated": 1798720249871,
+  "updated": 1798722045634,
   "articles": [
     {
       "id": "ma:172288",
@@ -368,6 +368,14 @@
       "title": "Caída la llegada de Uriburu",
       "date": "2026-12-30",
       "tags": "Versión rumor"
+    },
+    {
+      "id": "ma:172238",
+      "link": "https://www.mundoascenso.com.ar/noticia/172238-arango-continuara-en-el-verde",
+      "club": "Excursionistas",
+      "title": "Arango continuará en el verde",
+      "date": "2026-12-29",
+      "tags": "Renovación"
     }
   ]
 }
