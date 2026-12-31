@@ -409,7 +409,31 @@
       "market:1:tristan-suarez:baja:nehuen-kruger",
       "market:1:tristan-suarez:baja:nicolas-del-priore-quilmes-",
       "market:1:estudiantes-rio-cuarto-:alta:inaki-larthirigoyen-san-telmo-",
-      "market:1:san-telmo:baja:inaki-larthirigoyen-estudiantes-rio-cuarto-"
+      "market:1:san-telmo:baja:inaki-larthirigoyen-estudiantes-rio-cuarto-",
+      "market:1:agropecuario:baja:matias-molina-mitre-santiago-",
+      "market:1:aldosivi:alta:agustin-lamosa-central-norte-salta-",
+      "market:1:aldosivi:baja:martin-garcia",
+      "market:1:arsenal:baja:ivan-cabrera-san-martin-tucuman-",
+      "market:1:central-norte-salta-:baja:agustin-lamosa-aldosivi-",
+      "market:1:ciudad-de-bolivar:baja:lautaro-villegas-talleres-r-e-",
+      "market:1:deportivo-moron:alta:jorge-correa-estudiantes-",
+      "market:1:estudiantes:baja:jorge-correa-deportivo-moron-",
+      "market:1:estudiantes-rio-cuarto-:baja:sergio-ojeda",
+      "market:1:estudiantes-rio-cuarto-:baja:gonzalo-gonzalez-gimnasia-y-esgrima-lp-",
+      "market:1:ferro-carril-oeste:alta:delfor-minervino-gimnasia-jujuy-",
+      "market:1:ferro-carril-oeste:alta:luis-caceres",
+      "market:1:ferro-carril-oeste:baja:franco-garcia",
+      "market:1:gimnasia-jujuy-:baja:delfor-minervino-ferro-carril-oeste-",
+      "market:1:los-andes:baja:nazareno-fernandez-colombo-mitre-santiago-",
+      "market:1:mitre-santiago-:alta:jose-barreto",
+      "market:1:mitre-santiago-:alta:laureano-rodriguez-san-martin-tucuman-",
+      "market:1:mitre-santiago-:alta:nazareno-fernandez-colombo-los-andes-",
+      "market:1:mitre-santiago-:alta:matias-molina-agropecuario-",
+      "market:1:mitre-santiago-:alta:angelo-marchese-tigre-",
+      "market:1:mitre-santiago-:baja:martin-vazquez-camioneros-",
+      "market:1:san-martin-san-juan-:alta:alejo-mainero-atenas-de-rio-cuarto-",
+      "market:1:san-martin-tucuman-:alta:ivan-cabrera-arsenal-",
+      "market:1:san-martin-tucuman-:baja:laureano-rodriguez-mitre-santiago-"
     ],
     "/mercado-de-pases/2027/primera-b/2": [
       "market:2:acassuso:alta:bautista-carboni-defensores-unidos-",
@@ -647,7 +671,29 @@
       "market:2:villa-san-carlos:baja:tomas-hornos",
       "market:2:villa-san-carlos:baja:zago-zegarra",
       "market:2:villa-san-carlos:baja:rodrigo-salinas",
-      "market:2:sportivo-italiano:baja:facundo-gomez"
+      "market:2:sportivo-italiano:baja:facundo-gomez",
+      "market:2:berazategui:alta:mauro-ortiz-costa-brava-gral-pico-",
+      "market:2:berazategui:baja:alexis-godoy",
+      "market:2:berazategui:baja:ariel-vera",
+      "market:2:berazategui:baja:adrian-alfonzo-centro-espanol-",
+      "market:2:brown-adrogue-:baja:matias-noble",
+      "market:2:brown-adrogue-:baja:alexis-castano",
+      "market:2:defensores-unidos:baja:alan-sombra",
+      "market:2:deportivo-armenio:alta:lautaro-duarte-deportivo-riestra-",
+      "market:2:deportivo-armenio:alta:joan-sosa-defensa-y-justicia-",
+      "market:2:deportivo-merlo:alta:gonzalo-valenzuela",
+      "market:2:liniers:baja:alex-penoni",
+      "market:2:nueva-chicago:baja:enzo-roldan",
+      "market:2:nueva-chicago:baja:matias-bergara",
+      "market:2:nueva-chicago:baja:evelio-cardozo",
+      "market:2:nueva-chicago:baja:emiliano-mendez",
+      "market:2:nueva-chicago:baja:luciano-jachfe",
+      "market:2:nueva-chicago:baja:facundo-masuero",
+      "market:2:nueva-chicago:baja:alan-ruiz",
+      "market:2:nueva-chicago:baja:maximiliano-rogoski",
+      "market:2:nueva-chicago:baja:diego-arroyo",
+      "market:2:nueva-chicago:baja:gabriel-vega",
+      "market:2:talleres-r-e-:alta:lautaro-villegas-ciudad-de-bolivar-"
     ],
     "/mercado-de-pases/2027/primera-c/3": [
       "market:3:argentino-de-rosario:alta:alejo-fernandez-leones-fc-rosario-",
@@ -914,7 +960,21 @@
       "market:3:sportivo-barracas:baja:agustin-titunik",
       "market:3:sportivo-barracas:baja:jorge-rosas-quintero",
       "market:3:sportivo-barracas:baja:rodrigo-sequeira",
-      "market:3:sportivo-barracas:baja:enzo-rodrigues"
+      "market:3:sportivo-barracas:baja:enzo-rodrigues",
+      "market:3:centro-espanol:alta:santiago-orsini",
+      "market:3:centro-espanol:alta:adrian-alfonzo-berazategui-",
+      "market:3:general-lamadrid:baja:franco-davalos-puerto-nuevo-",
+      "market:3:general-lamadrid:baja:hugo-zarco",
+      "market:3:general-lamadrid:baja:dario-nami",
+      "market:3:general-lamadrid:baja:miqueas-gonzalez",
+      "market:3:leandro-n-alem:alta:ignacio-cahiza-puerto-nuevo-",
+      "market:3:puerto-nuevo:alta:franco-davalos-general-lamadrid-",
+      "market:3:puerto-nuevo:baja:ignacio-cahiza-leandro-n-alem-",
+      "market:3:puerto-nuevo:baja:enzo-ritacco",
+      "market:3:puerto-nuevo:baja:matias-sarmiento",
+      "market:3:puerto-nuevo:baja:joaquin-ramondino",
+      "market:3:puerto-nuevo:baja:ulises-mangiantini",
+      "market:3:puerto-nuevo:baja:jeremias-villarreal"
     ],
     "/mercado-de-pases/2027/promocional-amateur/4": [
       "market:4:alumni-de-los-hornos:baja:carlos-maciel",
@@ -1124,43 +1184,45 @@
       "market:5:villa-mitre-bahia-blanca-:alta:alberto-boggio-dt-boca-unidos-",
       "market:5:villa-mitre-bahia-blanca-:baja:diego-cochas-dt-",
       "market:5:villa-mitre-bahia-blanca-:baja:hugo-silva",
-      "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-"
+      "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-",
+      "market:5:atenas-de-rio-cuarto:baja:alejo-mainero-san-martin-san-juan-",
+      "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-"
     ]
   },
-  "updated": 1798658174356,
+  "updated": 1798677087696,
   "checks": {
-    "/mercado-de-pases/2027/primera-nacional/1": 409,
-    "/mercado-de-pases/2027/primera-b/2": 236,
-    "/mercado-de-pases/2027/primera-c/3": 265,
+    "/mercado-de-pases/2027/primera-nacional/1": 428,
+    "/mercado-de-pases/2027/primera-b/2": 258,
+    "/mercado-de-pases/2027/primera-c/3": 278,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
     "/mercado-de-pases/2027/federal-a/5": 172,
-    "/": 38,
-    "/categoria/primera-nacional/1": 19,
-    "/categoria/primera-b/2": 20,
-    "/categoria/primera-c/3": 25,
+    "/": 35,
+    "/categoria/primera-nacional/1": 24,
+    "/categoria/primera-b/2": 19,
+    "/categoria/primera-c/3": 27,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Quilmes": 0,
-    "YouTube · Nueva Chicago": 2,
     "YouTube · Chacarita Juniors": 0,
-    "YouTube · Ferro Carril Oeste": 0,
+    "YouTube · Nueva Chicago": 2,
+    "YouTube · Quilmes": 0,
     "YouTube · Deportivo Morón": 0,
     "YouTube · All Boys": 0,
+    "YouTube · Ferro Carril Oeste": 0,
+    "YouTube · Temperley": 0,
     "YouTube · Almirante Brown": 0,
     "YouTube · Atlético de Rafaela": 0,
-    "YouTube · Temperley": 0,
-    "YouTube · Gimnasia (Jujuy)": 0,
     "YouTube · Patronato": 0,
     "YouTube · Aldosivi": 0,
+    "YouTube · Gimnasia (Jujuy)": 0,
     "YouTube · Acassuso": 0,
     "YouTube · Atlanta": 0,
     "YouTube · Güemes": 0,
     "YouTube · Alvarado": 0,
-    "YouTube · Villa San Carlos": 0,
     "YouTube · Comunicaciones": 0,
-    "YouTube · Colegiales": 0,
+    "YouTube · Villa San Carlos": 0,
     "YouTube · San Martín (Burzaco)": 0,
+    "YouTube · Colegiales": 0,
     "YouTube · Sportivo Italiano": 0,
     "YouTube · Sol de América (Formosa)": 0,
     "YouTube · Camioneros": 0,
@@ -1519,6 +1581,771 @@
     }
   ],
   "news": [
+    {
+      "id": "market:1:agropecuario:baja:matias-molina-mitre-santiago-",
+      "source": "Solo Ascenso",
+      "title": "Matías Molina (Mitre (Santiago))",
+      "club": "Agropecuario",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:aldosivi:alta:agustin-lamosa-central-norte-salta-",
+      "source": "Solo Ascenso",
+      "title": "Agustín Lamosa (Central Norte (Salta))",
+      "club": "Aldosivi",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:aldosivi:baja:martin-garcia",
+      "source": "Solo Ascenso",
+      "title": "Martín García",
+      "club": "Aldosivi",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:arsenal:baja:ivan-cabrera-san-martin-tucuman-",
+      "source": "Solo Ascenso",
+      "title": "Iván Cabrera (San Martín (Tucumán))",
+      "club": "Arsenal",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:central-norte-salta-:baja:agustin-lamosa-aldosivi-",
+      "source": "Solo Ascenso",
+      "title": "Agustín Lamosa (Aldosivi)",
+      "club": "Central Norte (Salta)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:ciudad-de-bolivar:baja:lautaro-villegas-talleres-r-e-",
+      "source": "Solo Ascenso",
+      "title": "Lautaro Villegas (Talleres (R.E))",
+      "club": "Ciudad de Bolívar",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:deportivo-moron:alta:jorge-correa-estudiantes-",
+      "source": "Solo Ascenso",
+      "title": "Jorge Correa (Estudiantes)",
+      "club": "Deportivo Morón",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:estudiantes:baja:jorge-correa-deportivo-moron-",
+      "source": "Solo Ascenso",
+      "title": "Jorge Correa (Deportivo Morón)",
+      "club": "Estudiantes",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:estudiantes-rio-cuarto-:baja:sergio-ojeda",
+      "source": "Solo Ascenso",
+      "title": "Sergio Ojeda",
+      "club": "Estudiantes (Río Cuarto)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:estudiantes-rio-cuarto-:baja:gonzalo-gonzalez-gimnasia-y-esgrima-lp-",
+      "source": "Solo Ascenso",
+      "title": "Gonzalo González (Gimnasia y Esgrima (LP))",
+      "club": "Estudiantes (Río Cuarto)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:ferro-carril-oeste:alta:delfor-minervino-gimnasia-jujuy-",
+      "source": "Solo Ascenso",
+      "title": "Delfor Minervino (Gimnasia (Jujuy))",
+      "club": "Ferro Carril Oeste",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:ferro-carril-oeste:alta:luis-caceres",
+      "source": "Solo Ascenso",
+      "title": "Luis Cáceres",
+      "club": "Ferro Carril Oeste",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:ferro-carril-oeste:baja:franco-garcia",
+      "source": "Solo Ascenso",
+      "title": "Franco García",
+      "club": "Ferro Carril Oeste",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:gimnasia-jujuy-:baja:delfor-minervino-ferro-carril-oeste-",
+      "source": "Solo Ascenso",
+      "title": "Delfor Minervino (Ferro Carril Oeste)",
+      "club": "Gimnasia (Jujuy)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:los-andes:baja:nazareno-fernandez-colombo-mitre-santiago-",
+      "source": "Solo Ascenso",
+      "title": "Nazareno Fernández Colombo (Mitre (Santiago))",
+      "club": "Los Andes",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:alta:jose-barreto",
+      "source": "Solo Ascenso",
+      "title": "José Barreto",
+      "club": "Mitre (Santiago)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:alta:laureano-rodriguez-san-martin-tucuman-",
+      "source": "Solo Ascenso",
+      "title": "Laureano Rodríguez (San Martín (Tucumán))",
+      "club": "Mitre (Santiago)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:alta:nazareno-fernandez-colombo-los-andes-",
+      "source": "Solo Ascenso",
+      "title": "Nazareno Fernández Colombo (Los Andes)",
+      "club": "Mitre (Santiago)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:alta:matias-molina-agropecuario-",
+      "source": "Solo Ascenso",
+      "title": "Matías Molina (Agropecuario)",
+      "club": "Mitre (Santiago)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:alta:angelo-marchese-tigre-",
+      "source": "Solo Ascenso",
+      "title": "Ángelo Marchese (Tigre)",
+      "club": "Mitre (Santiago)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:mitre-santiago-:baja:martin-vazquez-camioneros-",
+      "source": "Solo Ascenso",
+      "title": "Martín Vázquez (Camioneros)",
+      "club": "Mitre (Santiago)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:san-martin-san-juan-:alta:alejo-mainero-atenas-de-rio-cuarto-",
+      "source": "Solo Ascenso",
+      "title": "Alejo Mainero (Atenas de Río Cuarto)",
+      "club": "San Martín (San Juan)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:san-martin-tucuman-:alta:ivan-cabrera-arsenal-",
+      "source": "Solo Ascenso",
+      "title": "Iván Cabrera (Arsenal)",
+      "club": "San Martín (Tucumán)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:1:san-martin-tucuman-:baja:laureano-rodriguez-mitre-santiago-",
+      "source": "Solo Ascenso",
+      "title": "Laureano Rodríguez (Mitre (Santiago))",
+      "club": "San Martín (Tucumán)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:berazategui:alta:mauro-ortiz-costa-brava-gral-pico-",
+      "source": "Solo Ascenso",
+      "title": "Mauro Ortiz (Costa Brava (Gral. Pico))",
+      "club": "Berazategui",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:berazategui:baja:alexis-godoy",
+      "source": "Solo Ascenso",
+      "title": "Alexis Godoy",
+      "club": "Berazategui",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:berazategui:baja:ariel-vera",
+      "source": "Solo Ascenso",
+      "title": "Ariel Vera",
+      "club": "Berazategui",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:berazategui:baja:adrian-alfonzo-centro-espanol-",
+      "source": "Solo Ascenso",
+      "title": "Adrián Alfonzo (Centro Español)",
+      "club": "Berazategui",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:brown-adrogue-:baja:matias-noble",
+      "source": "Solo Ascenso",
+      "title": "Matías Noble",
+      "club": "Brown (Adrogué)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:brown-adrogue-:baja:alexis-castano",
+      "source": "Solo Ascenso",
+      "title": "Alexis Castaño",
+      "club": "Brown (Adrogué)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:defensores-unidos:baja:alan-sombra",
+      "source": "Solo Ascenso",
+      "title": "Alan Sombra",
+      "club": "Defensores Unidos",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:deportivo-armenio:alta:lautaro-duarte-deportivo-riestra-",
+      "source": "Solo Ascenso",
+      "title": "Lautaro Duarte (Deportivo Riestra)",
+      "club": "Deportivo Armenio",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:deportivo-armenio:alta:joan-sosa-defensa-y-justicia-",
+      "source": "Solo Ascenso",
+      "title": "Joan Sosa (Defensa y Justicia)",
+      "club": "Deportivo Armenio",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:deportivo-merlo:alta:gonzalo-valenzuela",
+      "source": "Solo Ascenso",
+      "title": "Gonzalo Valenzuela",
+      "club": "Deportivo Merlo",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:liniers:baja:alex-penoni",
+      "source": "Solo Ascenso",
+      "title": "Alex Penoni",
+      "club": "Liniers",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:enzo-roldan",
+      "source": "Solo Ascenso",
+      "title": "Enzo Roldán",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:matias-bergara",
+      "source": "Solo Ascenso",
+      "title": "Matías Bergara",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:evelio-cardozo",
+      "source": "Solo Ascenso",
+      "title": "Evelio Cardozo",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:emiliano-mendez",
+      "source": "Solo Ascenso",
+      "title": "Emiliano Méndez",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:luciano-jachfe",
+      "source": "Solo Ascenso",
+      "title": "Luciano Jachfe",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:facundo-masuero",
+      "source": "Solo Ascenso",
+      "title": "Facundo Masuero",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:alan-ruiz",
+      "source": "Solo Ascenso",
+      "title": "Alan Ruiz",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:maximiliano-rogoski",
+      "source": "Solo Ascenso",
+      "title": "Maximiliano Rogoski",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:diego-arroyo",
+      "source": "Solo Ascenso",
+      "title": "Diego Arroyo",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:nueva-chicago:baja:gabriel-vega",
+      "source": "Solo Ascenso",
+      "title": "Gabriel Vega",
+      "club": "Nueva Chicago",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:2:talleres-r-e-:alta:lautaro-villegas-ciudad-de-bolivar-",
+      "source": "Solo Ascenso",
+      "title": "Lautaro Villegas (Ciudad de Bolívar)",
+      "club": "Talleres (R.E)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-b/2",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:centro-espanol:alta:santiago-orsini",
+      "source": "Solo Ascenso",
+      "title": "Santiago Orsini",
+      "club": "Centro Español",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:centro-espanol:alta:adrian-alfonzo-berazategui-",
+      "source": "Solo Ascenso",
+      "title": "Adrián Alfonzo (Berazategui)",
+      "club": "Centro Español",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:general-lamadrid:baja:franco-davalos-puerto-nuevo-",
+      "source": "Solo Ascenso",
+      "title": "Franco Davalos (Puerto Nuevo)",
+      "club": "General Lamadrid",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:general-lamadrid:baja:hugo-zarco",
+      "source": "Solo Ascenso",
+      "title": "Hugo Zarco",
+      "club": "General Lamadrid",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:general-lamadrid:baja:dario-nami",
+      "source": "Solo Ascenso",
+      "title": "Darío Nami",
+      "club": "General Lamadrid",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:general-lamadrid:baja:miqueas-gonzalez",
+      "source": "Solo Ascenso",
+      "title": "Miqueas González",
+      "club": "General Lamadrid",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:leandro-n-alem:alta:ignacio-cahiza-puerto-nuevo-",
+      "source": "Solo Ascenso",
+      "title": "Ignacio Cahiza (Puerto Nuevo)",
+      "club": "Leandro N. Alem",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:alta:franco-davalos-general-lamadrid-",
+      "source": "Solo Ascenso",
+      "title": "Franco Davalos (General Lamadrid)",
+      "club": "Puerto Nuevo",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:ignacio-cahiza-leandro-n-alem-",
+      "source": "Solo Ascenso",
+      "title": "Ignacio Cahiza (Leandro N. Alem)",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:enzo-ritacco",
+      "source": "Solo Ascenso",
+      "title": "Enzo Ritacco",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:matias-sarmiento",
+      "source": "Solo Ascenso",
+      "title": "Matías Sarmiento",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:joaquin-ramondino",
+      "source": "Solo Ascenso",
+      "title": "Joaquín Ramondino",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:ulises-mangiantini",
+      "source": "Solo Ascenso",
+      "title": "Ulises Mangiantini",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:3:puerto-nuevo:baja:jeremias-villarreal",
+      "source": "Solo Ascenso",
+      "title": "Jeremías Villarreal",
+      "club": "Puerto Nuevo",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:5:atenas-de-rio-cuarto:baja:alejo-mainero-san-martin-san-juan-",
+      "source": "Solo Ascenso",
+      "title": "Alejo Mainero (San Martín (San Juan))",
+      "club": "Atenas de Río Cuarto",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/federal-a/5",
+      "detected": 1798677087696
+    },
+    {
+      "id": "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-",
+      "source": "Solo Ascenso",
+      "title": "Mauro Ortiz (Berazategui)",
+      "club": "Costa Brava (Gral. Pico)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/federal-a/5",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235580",
+      "club": "ferro carril oeste",
+      "title": "Ferro suma caras nuevas para la próxima temporada",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/ferro-carril-oeste/ferro-suma-caras-nuevas-para-la-proxima-temporada/235580",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235604",
+      "club": "estudiantes rio cuarto",
+      "title": "Estudiantes de Río IV tiene dos salidas más en su plantel",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/estudiantes-rio-cuarto/estudiantes-de-rio-iv-tiene-dos-salidas-mas-en-su-plantel/235604",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235602",
+      "club": "talleres re",
+      "title": "Talleres confirmó la vuelta de otro histórico para el 2027",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/talleres-re/talleres-confirmo-la-vuelta-de-otro-historico-para-el-2027/235602",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235601",
+      "club": "general lamadrid",
+      "title": "General Lamadrid sufrió otras tres salidas en su plantel",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/general-lamadrid/general-lamadrid-sufrio-otras-tres-salidas-en-su-plantel/235601",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235600",
+      "club": "central cordoba rosario",
+      "title": "Un refuerzo y una renovación en Central Córdoba de Rosario",
+      "tags": "Alta · Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/central-cordoba-rosario/un-refuerzo-y-una-renovacion-en-central-cordoba-de-rosario/235600",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235599",
+      "club": "puerto nuevo",
+      "title": "Puerto Nuevo sufrió la baja de tres jugadores claves",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/puerto-nuevo/puerto-nuevo-sufrio-la-baja-de-tres-jugadores-claves/235599",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235598",
+      "club": "leandro n alem",
+      "title": "Leandro Alem presentó tres refuerzos para el 2027",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/leandro-n-alem/leandro-alem-presento-tres-refuerzos-para-el-2027/235598",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235595",
+      "club": "deportivo merlo",
+      "title": "Deportivo Merlo acordó la llegada de su segundo refuerzo",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/deportivo-merlo/deportivo-merlo-acordo-la-llegada-de-su-segundo-refuerzo/235595",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235593",
+      "club": "brown adrogue",
+      "title": "Brown de Adrogué se despide de dos jugadores más",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/brown-adrogue/brown-de-adrogue-se-despide-de-dos-jugadores-mas/235593",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235592",
+      "club": "centro espanol",
+      "title": "Viene de ascender con Berazategui y es refuerzo de Centro",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/centro-espanol/viene-de-ascender-con-berazategui-y-es-refuerzo-de-centro/235592",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235591",
+      "club": "ferro carril oeste",
+      "title": "Franco García rescindió su contrato y se despidió de Ferro",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/ferro-carril-oeste/franco-garcia-rescindio-su-contrato-y-se-despidio-de-ferro/235591",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235590",
+      "club": "san martin san juan",
+      "title": "San Martín acordó la llegada de su tercer refuerzo",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/san-martin-san-juan/san-martin-acordo-la-llegada-de-su-tercer-refuerzo/235590",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235589",
+      "club": "agropecuario",
+      "title": "Agropecuario sufre dos nuevas bajas en el plantel",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/agropecuario/agropecuario-sufre-dos-nuevas-bajas-en-el-plantel/235589",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235588",
+      "club": "mitre santiago",
+      "title": "Mitre de Santiago del Estero ya tiene cinco caras nuevas",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/mitre-santiago/mitre-de-santiago-del-estero-ya-tiene-cinco-caras-nuevas/235588",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235586",
+      "club": "sportivo italiano",
+      "title": "Sportivo Italiano sufrió la baja de otro de sus volantes",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/sportivo-italiano/sportivo-italiano-sufrio-la-baja-de-otro-de-sus-volantes/235586",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235584",
+      "club": "san martin tucuman",
+      "title": "Un refuerzo desde el Arse para el lateral izquierdo",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/san-martin-tucuman/un-refuerzo-desde-el-arse-para-el-lateral-izquierdo/235584",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235597",
+      "club": "mitre santiago",
+      "title": "Mitre de Santiago del Estero sufre una baja de peso",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/mitre-santiago/mitre-de-santiago-del-estero-sufre-una-baja-de-peso/235597",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235587",
+      "club": "argentino de quilmes",
+      "title": "Argentino de Quilmes aseguró la continuidad de un volante",
+      "tags": "Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/argentino-de-quilmes/argentino-de-quilmes-aseguro-la-continuidad-de-un-volante/235587",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235582",
+      "club": "canuelas fc",
+      "title": "Diego Aguirre puso el gancho y seguirá en Cañuelas",
+      "tags": "Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/canuelas-fc/diego-aguirre-puso-el-gancho-y-seguira-en-canuelas/235582",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235577",
+      "club": "sportivo barracas",
+      "title": "Una nueva incorporación para la delantera de Barracas",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/sportivo-barracas/una-nueva-incorporacion-para-la-delantera-de-barracas/235577",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235576",
+      "club": "centro espanol",
+      "title": "Desde el fútbol italiano llegó el primer refuerzo de Centro",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/centro-espanol/desde-el-futbol-italiano-llego-el-primer-refuerzo-de-centro/235576",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235575",
+      "club": "san telmo",
+      "title": "San Telmo sumó un defensor a préstamo desde Acassuso",
+      "tags": "Préstamo",
+      "link": "https://www.soloascenso.com.ar/notas/san-telmo/san-telmo-sumo-un-defensor-a-prestamo-desde-acassuso/235575",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
+    {
+      "id": "235578",
+      "club": "defensores unidos",
+      "title": "Defensores Unidos confirmó la continuidad de dos jugadores",
+      "tags": "Alta · Renovación",
+      "link": "https://www.soloascenso.com.ar/notas/defensores-unidos/defensores-unidos-confirmo-la-continuidad-de-dos-jugadores/235578",
+      "source": "Solo Ascenso",
+      "detected": 1798677087696
+    },
     {
       "id": "market:3:fenix:baja:diego-palacios-mena-leandro-n-alem-",
       "source": "Solo Ascenso",
@@ -2570,12 +3397,26 @@
     "235507",
     "235506",
     "235505",
-    "235504"
+    "235504",
+    "235604",
+    "235602",
+    "235601",
+    "235600",
+    "235599",
+    "235598",
+    "235597",
+    "235595",
+    "235593",
+    "235592",
+    "235591",
+    "235590",
+    "235589",
+    "235588"
   ],
   "run": {
-    "trigger": "push",
-    "id": "52821445868",
-    "completed": 1798658198980,
+    "trigger": "schedule",
+    "id": "52871029447",
+    "completed": 1798677112086,
     "sections": 12
   }
 }
