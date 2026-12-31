@@ -359,7 +359,7 @@
       "club": "Colegiales",
       "title": "Mercado de pases del tricolor",
       "date": "2026-12-29",
-      "tags": "Alta/Baja/Renovación"
+      "tags": "Alta · Baja · Renovación"
     },
     {
       "id": "ma:172270",
@@ -367,7 +367,7 @@
       "club": "Racing (Córdoba)",
       "title": "Caída la llegada de Uriburu",
       "date": "2026-12-30",
-      "tags": "Versión rumor"
+      "tags": "Versión"
     },
     {
       "id": "ma:172238",
@@ -383,7 +383,7 @@
       "club": "Atlético de Rafaela",
       "title": "Mancuso y Rinaldi a un paso de la crema",
       "date": "2026-12-29",
-      "tags": "Versión rumor"
+      "tags": "Versión"
     },
     {
       "id": "ma:172252",
@@ -391,7 +391,7 @@
       "club": "Atlético de Rafaela",
       "title": "Utrera y Marchioni a un paso de la crema",
       "date": "2026-12-30",
-      "tags": "Versión rumor"
+      "tags": "Versión"
     }
   ]
 }
