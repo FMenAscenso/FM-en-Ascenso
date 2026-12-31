@@ -1,6 +1,38 @@
 {
-  "updated": 1798754746222,
+  "updated": 1798756647866,
   "articles": [
+    {
+      "id": "ma:172306",
+      "link": "https://www.mundoascenso.com.ar/noticia/172306-llegaron-las-incorporaciones-al-equipo-de-cristian-piarrou",
+      "club": "Ciudad de Bolívar",
+      "title": "Llegaron las incorporaciones al equipo de Cristian Piarrou",
+      "date": "2026-12-31",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172305",
+      "link": "https://www.mundoascenso.com.ar/noticia/172305-incertidumbre-total-en-arsenal",
+      "club": "Arsenal",
+      "title": "Incertidumbre total en Arsenal",
+      "date": "2026-12-31",
+      "tags": "Versión"
+    },
+    {
+      "id": "ma:172304",
+      "link": "https://www.mundoascenso.com.ar/noticia/172304-apuesta-al-futuro-lisandro-gonzalez-firmo-su-primer-contrato-profesional",
+      "club": "Villa San Carlos",
+      "title": "Apuesta al futuro: Lisandro González firmó su primer contrato profesional",
+      "date": "2026-12-31",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172303",
+      "link": "https://www.mundoascenso.com.ar/noticia/172303-cuatro-firmas-de-primer-contrato-y-dos-incorporaciones-en-el-docke",
+      "club": "Dock Sud",
+      "title": "Cuatro firmas de primer contrato y dos incorporaciones en el docke",
+      "date": "2026-12-31",
+      "tags": "Alta · Renovación"
+    },
     {
       "id": "ma:172301",
       "link": "https://www.mundoascenso.com.ar/noticia/172301-perez-serra-no-continuara-en-chacarita",
