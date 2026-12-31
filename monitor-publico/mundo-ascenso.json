@@ -1,5 +1,5 @@
 {
-  "updated": 1798698727505,
+  "updated": 1798700533370,
   "articles": [
     {
       "id": "ma:172288",
@@ -302,6 +302,30 @@
       "link": "https://www.mundoascenso.com.ar/noticia/172231-correa-es-refuerzo-del-tricolor",
       "club": "Almagro",
       "title": "Correa es refuerzo del tricolor",
+      "date": "2026-12-29",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172220",
+      "link": "https://www.mundoascenso.com.ar/noticia/172220-milton-ramos-es-el-primer-refuerzo-del-milrayitas",
+      "club": "Los Andes",
+      "title": "Milton Ramos es el primer refuerzo del milrayitas",
+      "date": "2026-12-29",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172221",
+      "link": "https://www.mundoascenso.com.ar/noticia/172221-alejo-valenzuela-es-refuerzo-del-furgon",
+      "club": "UAI Urquiza",
+      "title": "Alejo Valenzuela es refuerzo del Furgón",
+      "date": "2026-12-29",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172235",
+      "link": "https://www.mundoascenso.com.ar/noticia/172235-juan-de-tomaso-es-nuevo-jugador-del-milrayitas",
+      "club": "Los Andes",
+      "title": "Juan De Tomaso es nuevo jugador del milrayitas",
       "date": "2026-12-29",
       "tags": "Alta"
     }
