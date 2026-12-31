@@ -440,7 +440,11 @@
       "market:1:quilmes:alta:juan-ignacio-capano-gimnasia-y-tiro-salta-",
       "market:1:quilmes:alta:lautaro-laborie-sportivo-las-parejas-",
       "market:1:all-boys:alta:franco-toloza-deportivo-moron-",
-      "market:1:deportivo-moron:baja:franco-toloza-all-boys-"
+      "market:1:deportivo-moron:baja:franco-toloza-all-boys-",
+      "market:1:ciudad-de-bolivar:baja:santiago-navarro",
+      "market:1:deportivo-moron:baja:juan-manuel-olivares-los-andes-",
+      "market:1:estudiantes-rio-cuarto-:alta:ivo-costantino",
+      "market:1:los-andes:alta:juan-manuel-olivares-deportivo-moron-"
     ],
     "/mercado-de-pases/2027/primera-b/2": [
       "market:2:acassuso:alta:bautista-carboni-defensores-unidos-",
@@ -981,7 +985,11 @@
       "market:3:puerto-nuevo:baja:matias-sarmiento",
       "market:3:puerto-nuevo:baja:joaquin-ramondino",
       "market:3:puerto-nuevo:baja:ulises-mangiantini",
-      "market:3:puerto-nuevo:baja:jeremias-villarreal"
+      "market:3:puerto-nuevo:baja:jeremias-villarreal",
+      "market:3:el-porvenir:baja:sergio-juarez-estrella-del-sur-alejandro-korn-",
+      "market:3:estrella-del-sur-alejandro-korn-:alta:sergio-juarez-el-porvenir-",
+      "market:3:estrella-del-sur-alejandro-korn-:alta:marcos-bale-yupanqui-",
+      "market:3:yupanqui:baja:marcos-bale-estrella-del-sur-alejandro-korn-"
     ],
     "/mercado-de-pases/2027/promocional-amateur/4": [
       "market:4:alumni-de-los-hornos:baja:carlos-maciel",
@@ -1195,88 +1203,95 @@
       "market:5:atenas-de-rio-cuarto:baja:alejo-mainero-san-martin-san-juan-",
       "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-",
       "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-",
-      "market:5:sportivo-las-parejas:baja:lautaro-laborie-quilmes-"
+      "market:5:sportivo-las-parejas:baja:lautaro-laborie-quilmes-",
+      "market:5:huracan-ingeniero-white-:baja:hector-zabala"
     ]
   },
-  "updated": 1798686806983,
+  "updated": 1798692975133,
   "checks": {
-    "/mercado-de-pases/2027/primera-nacional/1": 434,
+    "/mercado-de-pases/2027/primera-nacional/1": 437,
     "/mercado-de-pases/2027/primera-b/2": 258,
-    "/mercado-de-pases/2027/primera-c/3": 278,
+    "/mercado-de-pases/2027/primera-c/3": 281,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
-    "/mercado-de-pases/2027/federal-a/5": 174,
+    "/mercado-de-pases/2027/federal-a/5": 175,
     "/": 35,
-    "/categoria/primera-nacional/1": 23,
+    "/categoria/primera-nacional/1": 22,
     "/categoria/primera-b/2": 19,
     "/categoria/primera-c/3": 27,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 21,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Nueva Chicago": null,
-    "YouTube · Quilmes": null,
     "YouTube · Chacarita Juniors": null,
+    "YouTube · Quilmes": null,
+    "YouTube · Nueva Chicago": null,
     "YouTube · Deportivo Morón": null,
-    "YouTube · Ferro Carril Oeste": null,
     "YouTube · All Boys": null,
+    "YouTube · Ferro Carril Oeste": null,
     "YouTube · Almirante Brown": null,
-    "YouTube · Temperley": null,
     "YouTube · Atlético de Rafaela": null,
-    "YouTube · Gimnasia (Jujuy)": null,
-    "YouTube · Patronato": null,
+    "YouTube · Temperley": null,
     "YouTube · Aldosivi": null,
+    "YouTube · Patronato": null,
+    "YouTube · Gimnasia (Jujuy)": null,
+    "YouTube · Acassuso": null,
     "YouTube · Atlanta": null,
     "YouTube · Güemes": null,
-    "YouTube · Acassuso": 0,
+    "YouTube · Comunicaciones": null,
     "YouTube · Alvarado": null,
     "YouTube · Villa San Carlos": null,
-    "YouTube · Comunicaciones": 0,
-    "YouTube · San Martín (Burzaco)": null,
-    "YouTube · Sportivo Italiano": null,
     "YouTube · Colegiales": null,
+    "YouTube · Sportivo Italiano": null,
+    "YouTube · San Martín (Burzaco)": null,
     "YouTube · Sol de América (Formosa)": null,
     "YouTube · Camioneros": null,
     "YouTube · Argentino (Monte Maíz)": null,
-    "YouTube · Argentino de Quilmes": 0,
+    "YouTube · Chaco For Ever": null,
     "YouTube · Arsenal": null,
-    "YouTube · Chaco For Ever": 0,
+    "YouTube · Argentino de Quilmes": null,
+    "YouTube · Talleres (RE)": null,
     "YouTube · Luján": null,
     "YouTube · Real Pilar": null,
-    "YouTube · Talleres (RE)": null,
     "YouTube · Sportivo Belgrano (San Francisco)": null,
     "YouTube · San Martín (Mendoza)": null,
     "YouTube · Mitre (Posadas)": null,
-    "YouTube · Atlas": null,
     "YouTube · Deportivo Español": null,
     "YouTube · Cañuelas": null,
+    "YouTube · Atlas": null,
     "YouTube · Argentinos Juniors": null,
     "YouTube · Banfield": null,
-    "YouTube · Atlético Tucumán": 0,
+    "YouTube · Atlético Tucumán": null,
     "YouTube · Barracas Central": null,
     "YouTube · Boca Juniors": null,
-    "YouTube · Belgrano (Córdoba)": 0,
-    "YouTube · Central Córdoba (Santiago del Estero)": null,
+    "YouTube · Belgrano (Córdoba)": null,
     "YouTube · Defensa y Justicia": null,
+    "YouTube · Central Córdoba (Santiago del Estero)": null,
     "YouTube · Estudiantes (La Plata)": null,
-    "YouTube · Gimnasia (Mendoza)": null,
     "YouTube · Godoy Cruz": null,
     "YouTube · Gimnasia (La Plata)": null,
+    "YouTube · Gimnasia (Mendoza)": null,
     "YouTube · Independiente (Avellaneda)": null,
-    "YouTube · Huracán": null,
     "YouTube · Independiente Rivadavia": null,
-    "YouTube · Lanús": null,
-    "YouTube · Newell's Old Boys": null,
+    "YouTube · Huracán": null,
     "YouTube · Instituto (Córdoba)": null,
+    "YouTube · Newell's Old Boys": null,
+    "YouTube · Lanús": null,
     "YouTube · River Plate": null,
+    "YouTube · Racing Club (Avellaneda)": null,
     "YouTube · Platense": null,
-    "YouTube · Racing Club (Avellaneda)": 0,
-    "YouTube · San Lorenzo": null,
-    "YouTube · Rosario Central": null,
     "YouTube · Sarmiento (Junín)": null,
+    "YouTube · Rosario Central": null,
+    "YouTube · San Lorenzo": null,
+    "YouTube · Unión (Santa Fe)": null,
     "YouTube · Talleres de Córdoba": null,
-    "YouTube · Tigre": 0,
-    "YouTube · Unión (Santa Fe)": 0,
+    "YouTube · Tigre": null,
+    "YouTube · Deportivo Metalúrgico": null,
+    "YouTube · Control Orientado": null,
     "YouTube · Vélez Sarsfield": null,
-    "Instagram y X · citas en Solo Ascenso": 2
+    "YouTube · Náutico Hacoaj": null,
+    "YouTube · Everton (La Plata)": null,
+    "YouTube · Estrella de Berisso": null,
+    "YouTube · Social Atlético Televisión": null,
+    "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
     {
@@ -2047,9 +2062,217 @@
       "instagram": "velez",
       "x": "Velez",
       "youtube": "UCsUtojmGridIlaAa3P44qbw"
+    },
+    {
+      "club": "Control Orientado",
+      "instagram": "controlorientado_mc",
+      "youtube": "UCBo6GvPap3DPFtMN3q4paUw"
+    },
+    {
+      "club": "Alumni (Los Hornos)",
+      "instagram": "alumnideloshornos"
+    },
+    {
+      "club": "Atlético Pilar",
+      "instagram": "clubatleticopilaroficial"
+    },
+    {
+      "club": "Buenos Aires City",
+      "instagram": "buenosairescityfc",
+      "x": "BuenosAiresCFC"
+    },
+    {
+      "club": "Defensores de Glew",
+      "instagram": "defensores_de_glew"
+    },
+    {
+      "club": "Deportivo Metalúrgico",
+      "instagram": "deportivometalurgico",
+      "youtube": "UCgeELzI7bsRIUrchEWF9DcA"
+    },
+    {
+      "club": "Estrella de Berisso",
+      "instagram": "estrella_bsso",
+      "x": "Estrella_Bsso",
+      "youtube": "UCmUV-ePXii32vxZV44Xeg-w"
+    },
+    {
+      "club": "Everton (La Plata)",
+      "x": "EvertonLaPlata_",
+      "youtube": "UCT0saUsCZr3jA3GMxF79SwQ"
+    },
+    {
+      "club": "FC Ezeiza",
+      "instagram": "futbolclubezeiza"
+    },
+    {
+      "club": "Juventud de Bernal",
+      "instagram": "juventuddebernalfutbol"
+    },
+    {
+      "club": "Náutico Hacoaj",
+      "instagram": "hacoajoficial",
+      "x": "hacoaj",
+      "youtube": "UCNbh74IYNnWQu69BdsT2a_Q"
+    },
+    {
+      "club": "Las Mandarinas",
+      "instagram": "cdyflmok"
+    },
+    {
+      "club": "Social Atlético Televisión",
+      "instagram": "socialatleticotelevision",
+      "x": "_ClubSAT",
+      "youtube": "UCocB0mnVbD9OKQIW1pAcDFg"
+    },
+    {
+      "club": "Uribelarrea",
+      "instagram": "uribelarrea.fc.ok"
+    },
+    {
+      "club": "Sarmiento (Resistencia)",
+      "instagram": "clubsarmientooficial"
+    },
+    {
+      "club": "Tucumán Central",
+      "instagram": "clubtucumancentralof"
+    },
+    {
+      "club": "Racing (Olavarría)",
+      "instagram": "racingatleticclub"
+    },
+    {
+      "club": "Sportivo Desamparados",
+      "instagram": "csdesamparados.oficial"
+    },
+    {
+      "club": "Colón (San Justo)",
+      "instagram": "colondesanjusto",
+      "x": "ClubColonSJ"
+    },
+    {
+      "club": "Villa Cubas",
+      "instagram": "villacubas.ok"
+    },
+    {
+      "club": "General Paz Juniors",
+      "instagram": "generalpazjuniors.oficial",
+      "x": "GpjPrensa"
+    },
+    {
+      "club": "Academia Mascherano",
+      "instagram": "academiajaviermascherano"
     }
   ],
   "news": [
+    {
+      "id": "market:1:ciudad-de-bolivar:baja:santiago-navarro",
+      "source": "Solo Ascenso",
+      "title": "Santiago Navarro",
+      "club": "Ciudad de Bolívar",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:1:deportivo-moron:baja:juan-manuel-olivares-los-andes-",
+      "source": "Solo Ascenso",
+      "title": "Juan Manuel Olivares (Los Andes)",
+      "club": "Deportivo Morón",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:1:estudiantes-rio-cuarto-:alta:ivo-costantino",
+      "source": "Solo Ascenso",
+      "title": "Ivo Costantino",
+      "club": "Estudiantes (Río Cuarto)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:1:los-andes:alta:juan-manuel-olivares-deportivo-moron-",
+      "source": "Solo Ascenso",
+      "title": "Juan Manuel Olivares (Deportivo Morón)",
+      "club": "Los Andes",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:3:el-porvenir:baja:sergio-juarez-estrella-del-sur-alejandro-korn-",
+      "source": "Solo Ascenso",
+      "title": "Sergio Juárez (Estrella del Sur (Alejandro Korn))",
+      "club": "El Porvenir",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:3:estrella-del-sur-alejandro-korn-:alta:sergio-juarez-el-porvenir-",
+      "source": "Solo Ascenso",
+      "title": "Sergio Juárez (El Porvenir)",
+      "club": "Estrella del Sur (Alejandro Korn)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:3:estrella-del-sur-alejandro-korn-:alta:marcos-bale-yupanqui-",
+      "source": "Solo Ascenso",
+      "title": "Marcos Bale (Yupanqui)",
+      "club": "Estrella del Sur (Alejandro Korn)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:3:yupanqui:baja:marcos-bale-estrella-del-sur-alejandro-korn-",
+      "source": "Solo Ascenso",
+      "title": "Marcos Bale (Estrella del Sur (Alejandro Korn))",
+      "club": "Yupanqui",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-c/3",
+      "detected": 1798692975133
+    },
+    {
+      "id": "market:5:huracan-ingeniero-white-:baja:hector-zabala",
+      "source": "Solo Ascenso",
+      "title": "Hector Zabala",
+      "club": "Huracán (Ingeniero White)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/federal-a/5",
+      "detected": 1798692975133
+    },
+    {
+      "id": "235614",
+      "club": "estudiantes rio cuarto",
+      "title": "Dos incorporaciones para el ataque de Estudiantes de Río IV",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/estudiantes-rio-cuarto/dos-incorporaciones-para-el-ataque-de-estudiantes-de-rio-iv/235614",
+      "source": "Solo Ascenso",
+      "detected": 1798692975133
+    },
+    {
+      "id": "235612",
+      "club": "los andes",
+      "title": "Los Andes suma experiencia con el regreso de Olivares",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/los-andes/los-andes-suma-experiencia-con-el-regreso-de-olivares/235612",
+      "source": "Solo Ascenso",
+      "detected": 1798692975133
+    },
+    {
+      "id": "235611",
+      "club": "gimnasia y tiro salta",
+      "title": "Cuatro desvinculaciones más en Gimnasia y Tiro para el 2027",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/notas/gimnasia-y-tiro-salta/cuatro-desvinculaciones-mas-en-gimnasia-y-tiro-para-el-2027/235611",
+      "source": "Solo Ascenso",
+      "detected": 1798692975133
+    },
     {
       "id": "235610",
       "club": "estrella del sur alejandro korn",
@@ -4145,12 +4368,15 @@
     "235556",
     "235555",
     "235552",
-    "235610"
+    "235610",
+    "235614",
+    "235612",
+    "235611"
   ],
   "run": {
     "trigger": "push",
-    "id": "52892159435",
-    "completed": 1798686817008,
+    "id": "52904810548",
+    "completed": 1798692987350,
     "sections": 12
   }
 }
