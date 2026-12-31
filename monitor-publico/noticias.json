@@ -433,7 +433,11 @@
       "market:1:mitre-santiago-:baja:martin-vazquez-camioneros-",
       "market:1:san-martin-san-juan-:alta:alejo-mainero-atenas-de-rio-cuarto-",
       "market:1:san-martin-tucuman-:alta:ivan-cabrera-arsenal-",
-      "market:1:san-martin-tucuman-:baja:laureano-rodriguez-mitre-santiago-"
+      "market:1:san-martin-tucuman-:baja:laureano-rodriguez-mitre-santiago-",
+      "market:1:gimnasia-y-tiro-salta-:baja:gabriel-diaz",
+      "market:1:gimnasia-y-tiro-salta-:baja:juan-ignacio-capano-quilmes-",
+      "market:1:patronato-parana-:baja:diego-diaz-union-de-santa-fe-",
+      "market:1:quilmes:alta:juan-ignacio-capano-gimnasia-y-tiro-salta-"
     ],
     "/mercado-de-pases/2027/primera-b/2": [
       "market:2:acassuso:alta:bautista-carboni-defensores-unidos-",
@@ -1186,47 +1190,54 @@
       "market:5:villa-mitre-bahia-blanca-:baja:hugo-silva",
       "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-",
       "market:5:atenas-de-rio-cuarto:baja:alejo-mainero-san-martin-san-juan-",
-      "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-"
+      "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-",
+      "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-"
     ]
   },
-  "updated": 1798677087696,
+  "updated": 1798684709704,
   "checks": {
-    "/mercado-de-pases/2027/primera-nacional/1": 428,
+    "/mercado-de-pases/2027/primera-nacional/1": 432,
     "/mercado-de-pases/2027/primera-b/2": 258,
     "/mercado-de-pases/2027/primera-c/3": 278,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
-    "/mercado-de-pases/2027/federal-a/5": 172,
-    "/": 35,
-    "/categoria/primera-nacional/1": 24,
+    "/mercado-de-pases/2027/federal-a/5": 173,
+    "/": 34,
+    "/categoria/primera-nacional/1": 23,
     "/categoria/primera-b/2": 19,
     "/categoria/primera-c/3": 27,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Chacarita Juniors": 0,
-    "YouTube · Nueva Chicago": 2,
+    "YouTube · Nueva Chicago": null,
     "YouTube · Quilmes": 0,
-    "YouTube · Deportivo Morón": 0,
-    "YouTube · All Boys": 0,
+    "YouTube · Chacarita Juniors": 0,
+    "YouTube · Deportivo Morón": null,
+    "YouTube · All Boys": null,
     "YouTube · Ferro Carril Oeste": 0,
-    "YouTube · Temperley": 0,
+    "YouTube · Temperley": null,
+    "YouTube · Atlético de Rafaela": null,
     "YouTube · Almirante Brown": 0,
-    "YouTube · Atlético de Rafaela": 0,
     "YouTube · Patronato": 0,
-    "YouTube · Aldosivi": 0,
     "YouTube · Gimnasia (Jujuy)": 0,
+    "YouTube · Aldosivi": 0,
+    "YouTube · Atlanta": null,
     "YouTube · Acassuso": 0,
-    "YouTube · Atlanta": 0,
     "YouTube · Güemes": 0,
+    "YouTube · Comunicaciones": null,
+    "YouTube · Villa San Carlos": null,
     "YouTube · Alvarado": 0,
-    "YouTube · Comunicaciones": 0,
-    "YouTube · Villa San Carlos": 0,
+    "YouTube · Colegiales": null,
+    "YouTube · Sportivo Italiano": null,
     "YouTube · San Martín (Burzaco)": 0,
-    "YouTube · Colegiales": 0,
-    "YouTube · Sportivo Italiano": 0,
-    "YouTube · Sol de América (Formosa)": 0,
-    "YouTube · Camioneros": 0,
+    "YouTube · Camioneros": null,
     "YouTube · Argentino (Monte Maíz)": 0,
+    "YouTube · Sol de América (Formosa)": null,
+    "YouTube · Arsenal": null,
+    "YouTube · Chaco For Ever": null,
+    "YouTube · Argentino de Quilmes": null,
+    "YouTube · Talleres (RE)": 0,
+    "YouTube · Luján": 0,
+    "YouTube · Real Pilar": 0,
     "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
@@ -1578,9 +1589,118 @@
     {
       "club": "Almagro",
       "instagram": "clubalmagro1911"
+    },
+    {
+      "club": "Arsenal",
+      "instagram": "arsenalfutbolclub",
+      "x": "ArsenalOficial",
+      "youtube": "UC96L6tozaEk7mieZ1rG9nqg"
+    },
+    {
+      "club": "Chaco For Ever",
+      "instagram": "clubchacoforever",
+      "x": "ChacoForEverRes",
+      "youtube": "UC36Mg9s_WLos4z6MPHVL-zg"
+    },
+    {
+      "club": "Ciudad de Bolívar",
+      "instagram": "clubciudaddebolivar"
+    },
+    {
+      "club": "Tristán Suárez",
+      "instagram": "tsuarezoficial",
+      "x": "TSuarezOficial"
+    },
+    {
+      "club": "Argentino de Quilmes",
+      "instagram": "argdequilmesoficial",
+      "x": "ArgdeQuilmesOf",
+      "youtube": "UCQo_BEbDfZqKQgTBwvqXCaA"
+    },
+    {
+      "club": "Berazategui",
+      "instagram": "adboficial",
+      "x": "ADB_Oficial"
+    },
+    {
+      "club": "Flandria",
+      "instagram": "csydflandria",
+      "x": "CSyDFlandria"
+    },
+    {
+      "club": "Luján",
+      "instagram": "clublujan.oficial",
+      "x": "ClubLujan_Ok",
+      "youtube": "UCTiZpBj_EWbgXbRjFZl3P6w"
+    },
+    {
+      "club": "Real Pilar",
+      "instagram": "realpilar.fc",
+      "x": "RealPilar_FC",
+      "youtube": "UCuKPLumm_W0B73rim9GMdqg"
+    },
+    {
+      "club": "Talleres (RE)",
+      "instagram": "clubtalleres",
+      "x": "clubtalleresok",
+      "youtube": "UCgUklZvSldQ2rCM_XebFWCA"
     }
   ],
   "news": [
+    {
+      "id": "market:1:gimnasia-y-tiro-salta-:baja:gabriel-diaz",
+      "source": "Solo Ascenso",
+      "title": "Gabriel Díaz",
+      "club": "Gimnasia y Tiro (Salta)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798684709704
+    },
+    {
+      "id": "market:1:gimnasia-y-tiro-salta-:baja:juan-ignacio-capano-quilmes-",
+      "source": "Solo Ascenso",
+      "title": "Juan Ignacio Capano (Quilmes)",
+      "club": "Gimnasia y Tiro (Salta)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798684709704
+    },
+    {
+      "id": "market:1:patronato-parana-:baja:diego-diaz-union-de-santa-fe-",
+      "source": "Solo Ascenso",
+      "title": "Diego Díaz (Unión de Santa Fe)",
+      "club": "Patronato (Paraná)",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798684709704
+    },
+    {
+      "id": "market:1:quilmes:alta:juan-ignacio-capano-gimnasia-y-tiro-salta-",
+      "source": "Solo Ascenso",
+      "title": "Juan Ignacio Capano (Gimnasia y Tiro (Salta))",
+      "club": "Quilmes",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798684709704
+    },
+    {
+      "id": "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-",
+      "source": "Solo Ascenso",
+      "title": "Marco González -DT-",
+      "club": "Olimpo (Bahía Blanca)",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/federal-a/5",
+      "detected": 1798684709704
+    },
+    {
+      "id": "235605",
+      "club": "deportivo moron",
+      "title": "Un atacante de la categoría va a ser refuerzo de Morón",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/deportivo-moron/un-atacante-de-la-categoria-va-a-ser-refuerzo-de-moron/235605",
+      "source": "Solo Ascenso",
+      "detected": 1798684709704
+    },
     {
       "id": "market:1:agropecuario:baja:matias-molina-mitre-santiago-",
       "source": "Solo Ascenso",
@@ -3411,12 +3531,26 @@
     "235591",
     "235590",
     "235589",
-    "235588"
+    "235588",
+    "235605",
+    "235587",
+    "235586",
+    "235584",
+    "235582",
+    "235580",
+    "235578",
+    "235577",
+    "235576",
+    "235575",
+    "235502",
+    "235501",
+    "235499",
+    "235498"
   ],
   "run": {
-    "trigger": "schedule",
-    "id": "52871029447",
-    "completed": 1798677112086,
+    "trigger": "push",
+    "id": "52887777833",
+    "completed": 1798684733272,
     "sections": 12
   }
 }
