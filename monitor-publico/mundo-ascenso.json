@@ -1,5 +1,5 @@
 {
-  "updated": 1798718452278,
+  "updated": 1798720249871,
   "articles": [
     {
       "id": "ma:172288",
@@ -344,6 +344,30 @@
       "title": "Jugadores que finalizaron su contrato en el furgón",
       "date": "2026-12-29",
       "tags": "Baja"
+    },
+    {
+      "id": "ma:172213",
+      "link": "https://www.mundoascenso.com.ar/noticia/172213-bajas-en-bera",
+      "club": "Berazategui",
+      "title": "Bajas en Bera",
+      "date": "2026-12-29",
+      "tags": "Baja"
+    },
+    {
+      "id": "ma:172225",
+      "link": "https://www.mundoascenso.com.ar/noticia/172225-mercado-de-pases-del-tricolor",
+      "club": "Colegiales",
+      "title": "Mercado de pases del tricolor",
+      "date": "2026-12-29",
+      "tags": "Alta/Baja/Renovación"
+    },
+    {
+      "id": "ma:172270",
+      "link": "https://www.mundoascenso.com.ar/noticia/172270-caida-la-llegada-de-uriburu",
+      "club": "Racing (Córdoba)",
+      "title": "Caída la llegada de Uriburu",
+      "date": "2026-12-30",
+      "tags": "Versión rumor"
     }
   ]
 }
