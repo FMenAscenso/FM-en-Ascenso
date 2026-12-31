@@ -168,7 +168,8 @@
   {
     "club": "Deportivo Riestra",
     "instagram": "prensariestra",
-    "x": "prensariestra"
+    "x": "prensariestra",
+    "website": "https://deportivoriestra.com.ar/noticias"
   },
   {
     "club": "Alvarado",
@@ -601,7 +602,8 @@
     "club": "Banfield",
     "instagram": "cab_oficial",
     "x": "CAB_oficial",
-    "youtube": "UCZCOkt8evJqbeUvHzI5ll2g"
+    "youtube": "UCZCOkt8evJqbeUvHzI5ll2g",
+    "website": "https://clubabanfield.org/"
   },
   {
     "club": "Barracas Central",
@@ -625,7 +627,8 @@
     "club": "Central Córdoba (Santiago del Estero)",
     "instagram": "cacc.sde",
     "x": "cacc_sde",
-    "youtube": "UCPwYGkAdCbPvTvslx8-uQbQ"
+    "youtube": "UCPwYGkAdCbPvTvslx8-uQbQ",
+    "website": "https://www.cacentralcordoba.com/"
   },
   {
     "club": "Defensa y Justicia",
@@ -666,13 +669,15 @@
     "club": "Huracán",
     "instagram": "cahuracan",
     "x": "CAHuracan",
-    "youtube": "UC7jpil38CmCbslh2pMF3UlA"
+    "youtube": "UC7jpil38CmCbslh2pMF3UlA",
+    "website": "https://cahuracan.com/"
   },
   {
     "club": "Independiente (Avellaneda)",
     "instagram": "caindependiente",
     "x": "Independiente",
-    "youtube": "UCvjX3jBp_iLCZCpKqlXhHDw"
+    "youtube": "UCvjX3jBp_iLCZCpKqlXhHDw",
+    "website": "https://clubaindependiente.com.ar/futbol/noticias"
   },
   {
     "club": "Independiente Rivadavia",
@@ -690,19 +695,22 @@
     "club": "Lanús",
     "instagram": "clublanusoficial",
     "x": "clublanus",
-    "youtube": "UCB3oye5tUwvmX-xbEueTDCw"
+    "youtube": "UCB3oye5tUwvmX-xbEueTDCw",
+    "website": "https://clublanus.com/"
   },
   {
     "club": "Newell's Old Boys",
     "instagram": "newells",
     "x": "Newells",
-    "youtube": "UCezBCgae0PUa3JS9uG0ah3Q"
+    "youtube": "UCezBCgae0PUa3JS9uG0ah3Q",
+    "website": "https://www.newellsoldboys.com.ar/noticias"
   },
   {
     "club": "Platense",
     "instagram": "caplatense",
     "x": "caplatense",
-    "youtube": "UCxSDxfJgm_yJqsH_bHL4inQ"
+    "youtube": "UCxSDxfJgm_yJqsH_bHL4inQ",
+    "website": "https://cap.org.ar/"
   },
   {
     "club": "Racing Club (Avellaneda)",
@@ -744,13 +752,15 @@
     "club": "Tigre",
     "instagram": "catigreoficial",
     "x": "catigreoficial",
-    "youtube": "UCDgqPHVUXAM0pKC29FHIj1A"
+    "youtube": "UCDgqPHVUXAM0pKC29FHIj1A",
+    "website": "https://catigre.com.ar/noticias/futbol_profesional/"
   },
   {
     "club": "Unión (Santa Fe)",
     "instagram": "clubaunion",
     "x": "clubaunion",
-    "youtube": "UC1pzT_Zr8kmjuMg5oOo4SvA"
+    "youtube": "UC1pzT_Zr8kmjuMg5oOo4SvA",
+    "website": "https://www.clubaunion.com.ar/noticias/"
   },
   {
     "club": "Vélez Sarsfield",
