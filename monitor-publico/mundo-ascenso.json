@@ -1,6 +1,22 @@
 {
-  "updated": 1798743926296,
+  "updated": 1798745764521,
   "articles": [
+    {
+      "id": "ma:172301",
+      "link": "https://www.mundoascenso.com.ar/noticia/172301-perez-serra-no-continuara-en-chacarita",
+      "club": "Chacarita Juniors",
+      "title": "Pérez Serra no continuará en Chacarita",
+      "date": "2026-12-31",
+      "tags": "Baja"
+    },
+    {
+      "id": "ma:172302",
+      "link": "https://www.mundoascenso.com.ar/noticia/172302-bangardino-seguira-en-la-villa-el-berissense-extendio-su-vinculo-por-una-temporada-mas",
+      "club": "Villa San Carlos",
+      "title": "Bangardino seguirá en la Villa: el berissense extendió su vínculo por una temporada más",
+      "date": "2026-12-31",
+      "tags": "Renovación"
+    },
     {
       "id": "ma:172298",
       "link": "https://www.mundoascenso.com.ar/noticia/172298-no-sigue-pablo-ortiz-en-chaca",
