@@ -1,5 +1,5 @@
 {
-  "updated": 1798722045634,
+  "updated": 1798723977901,
   "articles": [
     {
       "id": "ma:172288",
@@ -376,6 +376,22 @@
       "title": "Arango continuará en el verde",
       "date": "2026-12-29",
       "tags": "Renovación"
+    },
+    {
+      "id": "ma:172232",
+      "link": "https://www.mundoascenso.com.ar/noticia/172232-mancuso-y-rinaldi-a-un-paso-de-la-crema",
+      "club": "Atlético de Rafaela",
+      "title": "Mancuso y Rinaldi a un paso de la crema",
+      "date": "2026-12-29",
+      "tags": "Versión rumor"
+    },
+    {
+      "id": "ma:172252",
+      "link": "https://www.mundoascenso.com.ar/noticia/172252-utrera-y-marchioni-a-un-paso-de-la-crema",
+      "club": "Atlético de Rafaela",
+      "title": "Utrera y Marchioni a un paso de la crema",
+      "date": "2026-12-30",
+      "tags": "Versión rumor"
     }
   ]
 }
