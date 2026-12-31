@@ -1194,7 +1194,7 @@
       "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-"
     ]
   },
-  "updated": 1798684964738,
+  "updated": 1798685056599,
   "checks": {
     "/mercado-de-pases/2027/primera-nacional/1": 432,
     "/mercado-de-pases/2027/primera-b/2": 258,
@@ -1209,40 +1209,40 @@
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
     "YouTube · Quilmes": 0,
-    "YouTube · Nueva Chicago": 2,
     "YouTube · Chacarita Juniors": 0,
-    "YouTube · Ferro Carril Oeste": 0,
+    "YouTube · Nueva Chicago": 2,
     "YouTube · All Boys": 0,
     "YouTube · Deportivo Morón": 0,
-    "YouTube · Almirante Brown": 0,
-    "YouTube · Temperley": 0,
+    "YouTube · Ferro Carril Oeste": 0,
     "YouTube · Atlético de Rafaela": 0,
-    "YouTube · Aldosivi": 0,
-    "YouTube · Patronato": 0,
+    "YouTube · Temperley": 0,
+    "YouTube · Almirante Brown": 0,
+    "YouTube · Patronato": null,
     "YouTube · Gimnasia (Jujuy)": 0,
-    "YouTube · Atlanta": 0,
+    "YouTube · Aldosivi": 0,
+    "YouTube · Güemes": null,
     "YouTube · Acassuso": 0,
-    "YouTube · Güemes": 0,
+    "YouTube · Atlanta": 0,
+    "YouTube · Villa San Carlos": null,
     "YouTube · Alvarado": 0,
     "YouTube · Comunicaciones": 0,
-    "YouTube · Villa San Carlos": 0,
-    "YouTube · Sportivo Italiano": 0,
     "YouTube · Colegiales": 0,
     "YouTube · San Martín (Burzaco)": 0,
+    "YouTube · Sportivo Italiano": 0,
+    "YouTube · Argentino (Monte Maíz)": null,
     "YouTube · Sol de América (Formosa)": 0,
-    "YouTube · Argentino (Monte Maíz)": 0,
     "YouTube · Camioneros": 0,
     "YouTube · Chaco For Ever": 0,
     "YouTube · Argentino de Quilmes": 0,
     "YouTube · Arsenal": 0,
-    "YouTube · Luján": 0,
-    "YouTube · Talleres (RE)": 0,
     "YouTube · Real Pilar": 0,
-    "YouTube · Sportivo Belgrano (San Francisco)": 0,
+    "YouTube · Luján": null,
+    "YouTube · Talleres (RE)": 0,
+    "YouTube · Sportivo Belgrano (San Francisco)": null,
     "YouTube · Mitre (Posadas)": 0,
-    "YouTube · San Martín (Mendoza)": 0,
-    "YouTube · Atlas": 0,
+    "YouTube · San Martín (Mendoza)": null,
     "YouTube · Deportivo Español": 0,
+    "YouTube · Atlas": 0,
     "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
@@ -1274,7 +1274,8 @@
     {
       "club": "Deportivo Morón",
       "instagram": "depmoronoficial",
-      "youtube": "UCWp55BfJukbsWUWKXtWtzbg"
+      "youtube": "UCWp55BfJukbsWUWKXtWtzbg",
+      "website": "https://deportivomoron.com.ar/futbol/primera/"
     },
     {
       "club": "Almirante Brown",
@@ -1307,7 +1308,8 @@
     },
     {
       "club": "San Miguel",
-      "instagram": "oficial.casm"
+      "instagram": "oficial.casm",
+      "website": "https://clubatleticosanmiguel.com.ar/category/noticias/"
     },
     {
       "club": "Estudiantes (Caseros)",
@@ -1624,7 +1626,8 @@
       "club": "Argentino de Quilmes",
       "instagram": "argdequilmesoficial",
       "x": "ArgdeQuilmesOf",
-      "youtube": "UCQo_BEbDfZqKQgTBwvqXCaA"
+      "youtube": "UCQo_BEbDfZqKQgTBwvqXCaA",
+      "website": "https://argdequilmes.com/category/noticias/"
     },
     {
       "club": "Berazategui",
@@ -1656,7 +1659,8 @@
     },
     {
       "club": "Altos Hornos Zapla",
-      "instagram": "clubahzoficial"
+      "instagram": "clubahzoficial",
+      "website": "https://altoshornoszapla.com/noticias"
     },
     {
       "club": "Atlético Escobar",
@@ -1730,7 +1734,8 @@
       "club": "Sportivo Belgrano (San Francisco)",
       "instagram": "clubspbelgrano",
       "x": "ClubSpBelgrano",
-      "youtube": "UCnIOHdkWk6shsL-t1wa715g"
+      "youtube": "UCnIOHdkWk6shsL-t1wa715g",
+      "website": "https://sportivobelgrano.com.ar/noticias/"
     },
     {
       "club": "Atlas",
@@ -3725,12 +3730,26 @@
     "235475",
     "235473",
     "235472",
-    "235469"
+    "235469",
+    "235468",
+    "235466",
+    "235465",
+    "235461",
+    "235460",
+    "235459",
+    "235458",
+    "235454",
+    "235453",
+    "235448",
+    "235439",
+    "235424",
+    "235422",
+    "235421"
   ],
   "run": {
     "trigger": "push",
-    "id": "52888301582",
-    "completed": 1798684989741,
+    "id": "52888496702",
+    "completed": 1798685082603,
     "sections": 12
   }
 }
