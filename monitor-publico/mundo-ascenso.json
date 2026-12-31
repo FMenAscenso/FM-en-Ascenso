@@ -1,5 +1,5 @@
 {
-  "updated": 1798713039676,
+  "updated": 1798715221330,
   "articles": [
     {
       "id": "ma:172288",
@@ -328,6 +328,22 @@
       "title": "Juan De Tomaso es nuevo jugador del milrayitas",
       "date": "2026-12-29",
       "tags": "Alta"
+    },
+    {
+      "id": "ma:172214",
+      "link": "https://www.mundoascenso.com.ar/noticia/172214-bajas-en-estrella-del-sur",
+      "club": "Estrella del Sur",
+      "title": "Bajas en Estrella del Sur",
+      "date": "2026-12-29",
+      "tags": "Baja"
+    },
+    {
+      "id": "ma:172208",
+      "link": "https://www.mundoascenso.com.ar/noticia/172208-jugadores-que-finalizaron-su-contrato-en-el-furgon",
+      "club": "UAI Urquiza",
+      "title": "Jugadores que finalizaron su contrato en el furgón",
+      "date": "2026-12-29",
+      "tags": "Baja"
     }
   ]
 }
