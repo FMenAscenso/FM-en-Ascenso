@@ -1,5 +1,5 @@
 {
-  "updated": 1798751174681,
+  "updated": 1798753013312,
   "articles": [
     {
       "id": "ma:172301",
@@ -488,6 +488,30 @@
       "title": "Utrera y Marchioni a un paso de la crema",
       "date": "2026-12-30",
       "tags": "Versión"
+    },
+    {
+      "id": "ma:171873",
+      "link": "https://www.mundoascenso.com.ar/noticia/171873-escalante-es-nuevo-refuerzo-del-charrua",
+      "club": "Central Córdoba (Rosario)",
+      "title": "Escalante es nuevo refuerzo del charrúa",
+      "date": "2026-12-12",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171976",
+      "link": "https://www.mundoascenso.com.ar/noticia/171976-cristaldo-sigue-en-el-funebrero",
+      "club": "Chacarita Juniors",
+      "title": "Cristaldo sigue en el funebrero",
+      "date": "2026-12-18",
+      "tags": "Renovación · Préstamo"
+    },
+    {
+      "id": "ma:172121",
+      "link": "https://www.mundoascenso.com.ar/noticia/172121-cinco-renovaciones-de-cara-al-2027",
+      "club": "Leones FC",
+      "title": "Cinco renovaciones de cara al 2027",
+      "date": "2026-12-24",
+      "tags": "Renovación"
     }
   ]
 }
