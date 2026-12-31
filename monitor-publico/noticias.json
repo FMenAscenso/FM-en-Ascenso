@@ -1198,84 +1198,85 @@
       "market:5:sportivo-las-parejas:baja:lautaro-laborie-quilmes-"
     ]
   },
-  "updated": 1798685990086,
+  "updated": 1798686806983,
   "checks": {
     "/mercado-de-pases/2027/primera-nacional/1": 434,
     "/mercado-de-pases/2027/primera-b/2": 258,
     "/mercado-de-pases/2027/primera-c/3": 278,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
     "/mercado-de-pases/2027/federal-a/5": 174,
-    "/": 34,
+    "/": 35,
     "/categoria/primera-nacional/1": 23,
     "/categoria/primera-b/2": 19,
     "/categoria/primera-c/3": 27,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 21,
     "/categoria/regional-amateur/6": 3,
+    "YouTube · Nueva Chicago": null,
+    "YouTube · Quilmes": null,
     "YouTube · Chacarita Juniors": null,
-    "YouTube · Quilmes": 0,
-    "YouTube · Nueva Chicago": 2,
-    "YouTube · All Boys": 0,
-    "YouTube · Deportivo Morón": 0,
-    "YouTube · Ferro Carril Oeste": 0,
+    "YouTube · Deportivo Morón": null,
+    "YouTube · Ferro Carril Oeste": null,
+    "YouTube · All Boys": null,
+    "YouTube · Almirante Brown": null,
     "YouTube · Temperley": null,
     "YouTube · Atlético de Rafaela": null,
-    "YouTube · Almirante Brown": 0,
-    "YouTube · Aldosivi": 0,
-    "YouTube · Gimnasia (Jujuy)": 0,
-    "YouTube · Patronato": 0,
-    "YouTube · Atlanta": 0,
-    "YouTube · Güemes": 0,
+    "YouTube · Gimnasia (Jujuy)": null,
+    "YouTube · Patronato": null,
+    "YouTube · Aldosivi": null,
+    "YouTube · Atlanta": null,
+    "YouTube · Güemes": null,
     "YouTube · Acassuso": 0,
-    "YouTube · Villa San Carlos": 0,
-    "YouTube · Alvarado": 0,
+    "YouTube · Alvarado": null,
+    "YouTube · Villa San Carlos": null,
     "YouTube · Comunicaciones": 0,
-    "YouTube · San Martín (Burzaco)": 0,
-    "YouTube · Sportivo Italiano": 0,
-    "YouTube · Colegiales": 0,
+    "YouTube · San Martín (Burzaco)": null,
+    "YouTube · Sportivo Italiano": null,
+    "YouTube · Colegiales": null,
+    "YouTube · Sol de América (Formosa)": null,
+    "YouTube · Camioneros": null,
     "YouTube · Argentino (Monte Maíz)": null,
-    "YouTube · Sol de América (Formosa)": 0,
-    "YouTube · Camioneros": 0,
-    "YouTube · Chaco For Ever": null,
     "YouTube · Argentino de Quilmes": 0,
-    "YouTube · Arsenal": 0,
-    "YouTube · Luján": 0,
-    "YouTube · Real Pilar": 0,
-    "YouTube · Talleres (RE)": 0,
+    "YouTube · Arsenal": null,
+    "YouTube · Chaco For Ever": 0,
+    "YouTube · Luján": null,
+    "YouTube · Real Pilar": null,
+    "YouTube · Talleres (RE)": null,
     "YouTube · Sportivo Belgrano (San Francisco)": null,
     "YouTube · San Martín (Mendoza)": null,
-    "YouTube · Mitre (Posadas)": 0,
+    "YouTube · Mitre (Posadas)": null,
+    "YouTube · Atlas": null,
     "YouTube · Deportivo Español": null,
-    "YouTube · Cañuelas": 0,
-    "YouTube · Atlas": 0,
+    "YouTube · Cañuelas": null,
+    "YouTube · Argentinos Juniors": null,
+    "YouTube · Banfield": null,
     "YouTube · Atlético Tucumán": 0,
-    "YouTube · Argentinos Juniors": 0,
-    "YouTube · Banfield": 0,
     "YouTube · Barracas Central": null,
     "YouTube · Boca Juniors": null,
     "YouTube · Belgrano (Córdoba)": 0,
-    "YouTube · Central Córdoba (Santiago del Estero)": 0,
-    "YouTube · Defensa y Justicia": 0,
-    "YouTube · Estudiantes (La Plata)": 0,
-    "YouTube · Godoy Cruz": 0,
-    "YouTube · Gimnasia (La Plata)": 0,
-    "YouTube · Gimnasia (Mendoza)": 0,
+    "YouTube · Central Córdoba (Santiago del Estero)": null,
+    "YouTube · Defensa y Justicia": null,
+    "YouTube · Estudiantes (La Plata)": null,
+    "YouTube · Gimnasia (Mendoza)": null,
+    "YouTube · Godoy Cruz": null,
+    "YouTube · Gimnasia (La Plata)": null,
     "YouTube · Independiente (Avellaneda)": null,
-    "YouTube · Independiente Rivadavia": 0,
-    "YouTube · Huracán": 0,
-    "YouTube · Lanús": 0,
-    "YouTube · Instituto (Córdoba)": 0,
-    "YouTube · Newell's Old Boys": 2,
+    "YouTube · Huracán": null,
+    "YouTube · Independiente Rivadavia": null,
+    "YouTube · Lanús": null,
+    "YouTube · Newell's Old Boys": null,
+    "YouTube · Instituto (Córdoba)": null,
+    "YouTube · River Plate": null,
+    "YouTube · Platense": null,
     "YouTube · Racing Club (Avellaneda)": 0,
-    "YouTube · River Plate": 0,
-    "YouTube · Platense": 0,
     "YouTube · San Lorenzo": null,
-    "YouTube · Rosario Central": 0,
-    "YouTube · Sarmiento (Junín)": 0,
+    "YouTube · Rosario Central": null,
+    "YouTube · Sarmiento (Junín)": null,
+    "YouTube · Talleres de Córdoba": null,
     "YouTube · Tigre": 0,
-    "YouTube · Talleres de Córdoba": 4,
     "YouTube · Unión (Santa Fe)": 0,
-    "YouTube · Vélez Sarsfield": 0
+    "YouTube · Vélez Sarsfield": null,
+    "Instagram y X · citas en Solo Ascenso": 2
   },
   "accounts": [
     {
@@ -1447,7 +1448,8 @@
     {
       "club": "Deportivo Riestra",
       "instagram": "prensariestra",
-      "x": "prensariestra"
+      "x": "prensariestra",
+      "website": "https://deportivoriestra.com.ar/noticias"
     },
     {
       "club": "Alvarado",
@@ -1880,7 +1882,8 @@
       "club": "Banfield",
       "instagram": "cab_oficial",
       "x": "CAB_oficial",
-      "youtube": "UCZCOkt8evJqbeUvHzI5ll2g"
+      "youtube": "UCZCOkt8evJqbeUvHzI5ll2g",
+      "website": "https://clubabanfield.org/"
     },
     {
       "club": "Barracas Central",
@@ -1904,7 +1907,8 @@
       "club": "Central Córdoba (Santiago del Estero)",
       "instagram": "cacc.sde",
       "x": "cacc_sde",
-      "youtube": "UCPwYGkAdCbPvTvslx8-uQbQ"
+      "youtube": "UCPwYGkAdCbPvTvslx8-uQbQ",
+      "website": "https://www.cacentralcordoba.com/"
     },
     {
       "club": "Defensa y Justicia",
@@ -1945,13 +1949,15 @@
       "club": "Huracán",
       "instagram": "cahuracan",
       "x": "CAHuracan",
-      "youtube": "UC7jpil38CmCbslh2pMF3UlA"
+      "youtube": "UC7jpil38CmCbslh2pMF3UlA",
+      "website": "https://cahuracan.com/"
     },
     {
       "club": "Independiente (Avellaneda)",
       "instagram": "caindependiente",
       "x": "Independiente",
-      "youtube": "UCvjX3jBp_iLCZCpKqlXhHDw"
+      "youtube": "UCvjX3jBp_iLCZCpKqlXhHDw",
+      "website": "https://clubaindependiente.com.ar/futbol/noticias"
     },
     {
       "club": "Independiente Rivadavia",
@@ -1969,19 +1975,22 @@
       "club": "Lanús",
       "instagram": "clublanusoficial",
       "x": "clublanus",
-      "youtube": "UCB3oye5tUwvmX-xbEueTDCw"
+      "youtube": "UCB3oye5tUwvmX-xbEueTDCw",
+      "website": "https://clublanus.com/"
     },
     {
       "club": "Newell's Old Boys",
       "instagram": "newells",
       "x": "Newells",
-      "youtube": "UCezBCgae0PUa3JS9uG0ah3Q"
+      "youtube": "UCezBCgae0PUa3JS9uG0ah3Q",
+      "website": "https://www.newellsoldboys.com.ar/noticias"
     },
     {
       "club": "Platense",
       "instagram": "caplatense",
       "x": "caplatense",
-      "youtube": "UCxSDxfJgm_yJqsH_bHL4inQ"
+      "youtube": "UCxSDxfJgm_yJqsH_bHL4inQ",
+      "website": "https://cap.org.ar/"
     },
     {
       "club": "Racing Club (Avellaneda)",
@@ -2023,13 +2032,15 @@
       "club": "Tigre",
       "instagram": "catigreoficial",
       "x": "catigreoficial",
-      "youtube": "UCDgqPHVUXAM0pKC29FHIj1A"
+      "youtube": "UCDgqPHVUXAM0pKC29FHIj1A",
+      "website": "https://catigre.com.ar/noticias/futbol_profesional/"
     },
     {
       "club": "Unión (Santa Fe)",
       "instagram": "clubaunion",
       "x": "clubaunion",
-      "youtube": "UC1pzT_Zr8kmjuMg5oOo4SvA"
+      "youtube": "UC1pzT_Zr8kmjuMg5oOo4SvA",
+      "website": "https://www.clubaunion.com.ar/noticias/"
     },
     {
       "club": "Vélez Sarsfield",
@@ -2039,6 +2050,33 @@
     }
   ],
   "news": [
+    {
+      "id": "235610",
+      "club": "estrella del sur alejandro korn",
+      "title": "Estrella del Sur presentó a sus primeros dos refuerzos",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/estrella-del-sur-alejandro-korn/estrella-del-sur-presento-a-sus-primeros-dos-refuerzos/235610",
+      "source": "Solo Ascenso",
+      "detected": 1798686806983
+    },
+    {
+      "source": "Instagram",
+      "id": "Instagram:DhlbAmpDxu0",
+      "club": "Estrella del Sur",
+      "link": "https://www.instagram.com/p/DhlbAmpDxu0/",
+      "title": "Publicación citada en «Estrella del Sur presentó a sus primeros dos refuerzos»",
+      "tags": "Alta",
+      "detected": 1798686806983
+    },
+    {
+      "source": "Instagram",
+      "id": "Instagram:DhlqY6to7rD",
+      "club": "Estrella del Sur",
+      "link": "https://www.instagram.com/p/DhlqY6to7rD/",
+      "title": "Publicación citada en «Estrella del Sur presentó a sus primeros dos refuerzos»",
+      "tags": "Alta",
+      "detected": 1798686806983
+    },
     {
       "id": "market:1:all-boys:alta:franco-toloza-deportivo-moron-",
       "source": "Solo Ascenso",
@@ -4106,12 +4144,13 @@
     "235557",
     "235556",
     "235555",
-    "235552"
+    "235552",
+    "235610"
   ],
   "run": {
     "trigger": "push",
-    "id": "52890399348",
-    "completed": 1798685998656,
+    "id": "52892159435",
+    "completed": 1798686817008,
     "sections": 12
   }
 }
