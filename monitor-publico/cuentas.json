@@ -91,7 +91,8 @@
   },
   {
     "club": "Racing (Córdoba)",
-    "instagram": "clubaracing"
+    "instagram": "clubaracing",
+    "x": "ClubARacing"
   },
   {
     "club": "Estudiantes (Río Cuarto)",
@@ -338,11 +339,14 @@
   },
   {
     "club": "Argentino de Rosario",
-    "x": "CAArgentinoOK"
+    "x": "CAArgentinoOK",
+    "instagram": "caargentinofutbol"
   },
   {
     "club": "Sol de América (Formosa)",
-    "youtube": "UChT61qODA3_VBh6cNUnckfQ"
+    "youtube": "UChT61qODA3_VBh6cNUnckfQ",
+    "instagram": "clubsoldeamericaformosa",
+    "x": "SolDeAmerica_Of"
   },
   {
     "club": "Almagro",
@@ -402,5 +406,162 @@
     "instagram": "clubtalleres",
     "x": "clubtalleresok",
     "youtube": "UCgUklZvSldQ2rCM_XebFWCA"
+  },
+  {
+    "club": "Altos Hornos Zapla",
+    "instagram": "clubahzoficial"
+  },
+  {
+    "club": "Atlético Escobar",
+    "instagram": "atleticoescobarfc"
+  },
+  {
+    "club": "Círculo Deportivo",
+    "instagram": "circulodeportivo",
+    "x": "clubCirculo"
+  },
+  {
+    "club": "Defensores de Vilelas",
+    "instagram": "defensoresdevilelas",
+    "x": "defeprensa"
+  },
+  {
+    "club": "Deportivo Rincón",
+    "instagram": "deporincon"
+  },
+  {
+    "club": "El Linqueño",
+    "instagram": "cael1915"
+  },
+  {
+    "club": "FADEP",
+    "instagram": "fundacion_amigospd"
+  },
+  {
+    "club": "Gimnasia (Concepción del Uruguay)",
+    "instagram": "clubgimnasiacdelu",
+    "x": "GimnasiaCDelUof"
+  },
+  {
+    "club": "Huracán (Ingeniero White)",
+    "instagram": "huracanwhite",
+    "x": "huracanwhite"
+  },
+  {
+    "club": "Independiente (Chivilcoy)",
+    "instagram": "independientedechivilcoy"
+  },
+  {
+    "club": "Juventud Unida (Gualeguaychú)",
+    "instagram": "cdju_oficial"
+  },
+  {
+    "club": "Kimberley",
+    "instagram": "kimberleyoficial",
+    "x": "ClubKimberleyOK"
+  },
+  {
+    "club": "Mitre (Posadas)",
+    "instagram": "mitre_futbol_mnes",
+    "youtube": "UCPCjWUpTVlJ-ksOlpA3Phgg"
+  },
+  {
+    "club": "Pacífico (General Alvear)",
+    "instagram": "sportclubpacifico"
+  },
+  {
+    "club": "San Martín (Mendoza)",
+    "instagram": "atleticoclubsanmartin",
+    "x": "acsmmza",
+    "youtube": "UC8WG819k0vw4YBKeADcLE4w"
+  },
+  {
+    "club": "Sarmiento (La Banda)",
+    "instagram": "clubsarmientolb"
+  },
+  {
+    "club": "Sportivo Belgrano (San Francisco)",
+    "instagram": "clubspbelgrano",
+    "x": "ClubSpBelgrano",
+    "youtube": "UCnIOHdkWk6shsL-t1wa715g"
+  },
+  {
+    "club": "Atlas",
+    "instagram": "atlas_laotra_pasion",
+    "x": "Laotrapasion",
+    "youtube": "UCxLayG8YTGJdjbHpVzTZfpQ"
+  },
+  {
+    "club": "Barrancas FC",
+    "instagram": "barrancas.fc",
+    "x": "BarrancasFC"
+  },
+  {
+    "club": "Cañuelas",
+    "x": "CFC1911"
+  },
+  {
+    "club": "Central Ballester",
+    "instagram": "prensaballester",
+    "x": "PrensaBallester"
+  },
+  {
+    "club": "Central Córdoba (Rosario)",
+    "instagram": "centralcordoba.oficial",
+    "x": "centralcordoba"
+  },
+  {
+    "club": "Centro Español",
+    "instagram": "info.centroespanol",
+    "x": "CentroPrensaOK"
+  },
+  {
+    "club": "Deportivo Español",
+    "instagram": "clubdeportivoespanol",
+    "x": "CDEspanol",
+    "youtube": "UClkIput74hj-S63c-0Ntnng"
+  },
+  {
+    "club": "Deportivo Paraguayo",
+    "instagram": "deportivoparaguayo"
+  },
+  {
+    "club": "Fénix",
+    "instagram": "clubatleticofenix",
+    "x": "PrensaFenix"
+  },
+  {
+    "club": "J.J. Urquiza",
+    "instagram": "jjurquizacaseros",
+    "x": "JJUrquiza"
+  },
+  {
+    "club": "Juventud Unida",
+    "instagram": "cdsjuprensa",
+    "x": "CDSJUPrensa"
+  },
+  {
+    "club": "Leones FC",
+    "instagram": "leonesderosariofc"
+  },
+  {
+    "club": "Mercedes",
+    "instagram": "clubmercedesoficial",
+    "x": "clubmercedesok"
+  },
+  {
+    "club": "Sacachispas",
+    "instagram": "sacachispasok",
+    "x": "SacachispasOK"
+  },
+  {
+    "club": "Sportivo Barracas",
+    "instagram": "clubsportivobarracas",
+    "x": "sbarracas"
+  },
+  {
+    "club": "Victoriano Arenas",
+    "instagram": "victorianoarenas1928",
+    "x": "CAVA_oficial"
   }
 ]
