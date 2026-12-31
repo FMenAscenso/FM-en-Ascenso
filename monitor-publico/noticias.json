@@ -1194,7 +1194,7 @@
       "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-"
     ]
   },
-  "updated": 1798684709704,
+  "updated": 1798684964738,
   "checks": {
     "/mercado-de-pases/2027/primera-nacional/1": 432,
     "/mercado-de-pases/2027/primera-b/2": 258,
@@ -1208,36 +1208,41 @@
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Nueva Chicago": null,
     "YouTube · Quilmes": 0,
+    "YouTube · Nueva Chicago": 2,
     "YouTube · Chacarita Juniors": 0,
-    "YouTube · Deportivo Morón": null,
-    "YouTube · All Boys": null,
     "YouTube · Ferro Carril Oeste": 0,
-    "YouTube · Temperley": null,
-    "YouTube · Atlético de Rafaela": null,
+    "YouTube · All Boys": 0,
+    "YouTube · Deportivo Morón": 0,
     "YouTube · Almirante Brown": 0,
+    "YouTube · Temperley": 0,
+    "YouTube · Atlético de Rafaela": 0,
+    "YouTube · Aldosivi": 0,
     "YouTube · Patronato": 0,
     "YouTube · Gimnasia (Jujuy)": 0,
-    "YouTube · Aldosivi": 0,
-    "YouTube · Atlanta": null,
+    "YouTube · Atlanta": 0,
     "YouTube · Acassuso": 0,
     "YouTube · Güemes": 0,
-    "YouTube · Comunicaciones": null,
-    "YouTube · Villa San Carlos": null,
     "YouTube · Alvarado": 0,
-    "YouTube · Colegiales": null,
-    "YouTube · Sportivo Italiano": null,
+    "YouTube · Comunicaciones": 0,
+    "YouTube · Villa San Carlos": 0,
+    "YouTube · Sportivo Italiano": 0,
+    "YouTube · Colegiales": 0,
     "YouTube · San Martín (Burzaco)": 0,
-    "YouTube · Camioneros": null,
+    "YouTube · Sol de América (Formosa)": 0,
     "YouTube · Argentino (Monte Maíz)": 0,
-    "YouTube · Sol de América (Formosa)": null,
-    "YouTube · Arsenal": null,
-    "YouTube · Chaco For Ever": null,
-    "YouTube · Argentino de Quilmes": null,
-    "YouTube · Talleres (RE)": 0,
+    "YouTube · Camioneros": 0,
+    "YouTube · Chaco For Ever": 0,
+    "YouTube · Argentino de Quilmes": 0,
+    "YouTube · Arsenal": 0,
     "YouTube · Luján": 0,
+    "YouTube · Talleres (RE)": 0,
     "YouTube · Real Pilar": 0,
+    "YouTube · Sportivo Belgrano (San Francisco)": 0,
+    "YouTube · Mitre (Posadas)": 0,
+    "YouTube · San Martín (Mendoza)": 0,
+    "YouTube · Atlas": 0,
+    "YouTube · Deportivo Español": 0,
     "Instagram y X · citas en Solo Ascenso": 0
   },
   "accounts": [
@@ -1333,7 +1338,8 @@
     },
     {
       "club": "Racing (Córdoba)",
-      "instagram": "clubaracing"
+      "instagram": "clubaracing",
+      "x": "ClubARacing"
     },
     {
       "club": "Estudiantes (Río Cuarto)",
@@ -1580,11 +1586,14 @@
     },
     {
       "club": "Argentino de Rosario",
-      "x": "CAArgentinoOK"
+      "x": "CAArgentinoOK",
+      "instagram": "caargentinofutbol"
     },
     {
       "club": "Sol de América (Formosa)",
-      "youtube": "UChT61qODA3_VBh6cNUnckfQ"
+      "youtube": "UChT61qODA3_VBh6cNUnckfQ",
+      "instagram": "clubsoldeamericaformosa",
+      "x": "SolDeAmerica_Of"
     },
     {
       "club": "Almagro",
@@ -1644,6 +1653,163 @@
       "instagram": "clubtalleres",
       "x": "clubtalleresok",
       "youtube": "UCgUklZvSldQ2rCM_XebFWCA"
+    },
+    {
+      "club": "Altos Hornos Zapla",
+      "instagram": "clubahzoficial"
+    },
+    {
+      "club": "Atlético Escobar",
+      "instagram": "atleticoescobarfc"
+    },
+    {
+      "club": "Círculo Deportivo",
+      "instagram": "circulodeportivo",
+      "x": "clubCirculo"
+    },
+    {
+      "club": "Defensores de Vilelas",
+      "instagram": "defensoresdevilelas",
+      "x": "defeprensa"
+    },
+    {
+      "club": "Deportivo Rincón",
+      "instagram": "deporincon"
+    },
+    {
+      "club": "El Linqueño",
+      "instagram": "cael1915"
+    },
+    {
+      "club": "FADEP",
+      "instagram": "fundacion_amigospd"
+    },
+    {
+      "club": "Gimnasia (Concepción del Uruguay)",
+      "instagram": "clubgimnasiacdelu",
+      "x": "GimnasiaCDelUof"
+    },
+    {
+      "club": "Huracán (Ingeniero White)",
+      "instagram": "huracanwhite",
+      "x": "huracanwhite"
+    },
+    {
+      "club": "Independiente (Chivilcoy)",
+      "instagram": "independientedechivilcoy"
+    },
+    {
+      "club": "Juventud Unida (Gualeguaychú)",
+      "instagram": "cdju_oficial"
+    },
+    {
+      "club": "Kimberley",
+      "instagram": "kimberleyoficial",
+      "x": "ClubKimberleyOK"
+    },
+    {
+      "club": "Mitre (Posadas)",
+      "instagram": "mitre_futbol_mnes",
+      "youtube": "UCPCjWUpTVlJ-ksOlpA3Phgg"
+    },
+    {
+      "club": "Pacífico (General Alvear)",
+      "instagram": "sportclubpacifico"
+    },
+    {
+      "club": "San Martín (Mendoza)",
+      "instagram": "atleticoclubsanmartin",
+      "x": "acsmmza",
+      "youtube": "UC8WG819k0vw4YBKeADcLE4w"
+    },
+    {
+      "club": "Sarmiento (La Banda)",
+      "instagram": "clubsarmientolb"
+    },
+    {
+      "club": "Sportivo Belgrano (San Francisco)",
+      "instagram": "clubspbelgrano",
+      "x": "ClubSpBelgrano",
+      "youtube": "UCnIOHdkWk6shsL-t1wa715g"
+    },
+    {
+      "club": "Atlas",
+      "instagram": "atlas_laotra_pasion",
+      "x": "Laotrapasion",
+      "youtube": "UCxLayG8YTGJdjbHpVzTZfpQ"
+    },
+    {
+      "club": "Barrancas FC",
+      "instagram": "barrancas.fc",
+      "x": "BarrancasFC"
+    },
+    {
+      "club": "Cañuelas",
+      "x": "CFC1911"
+    },
+    {
+      "club": "Central Ballester",
+      "instagram": "prensaballester",
+      "x": "PrensaBallester"
+    },
+    {
+      "club": "Central Córdoba (Rosario)",
+      "instagram": "centralcordoba.oficial",
+      "x": "centralcordoba"
+    },
+    {
+      "club": "Centro Español",
+      "instagram": "info.centroespanol",
+      "x": "CentroPrensaOK"
+    },
+    {
+      "club": "Deportivo Español",
+      "instagram": "clubdeportivoespanol",
+      "x": "CDEspanol",
+      "youtube": "UClkIput74hj-S63c-0Ntnng"
+    },
+    {
+      "club": "Deportivo Paraguayo",
+      "instagram": "deportivoparaguayo"
+    },
+    {
+      "club": "Fénix",
+      "instagram": "clubatleticofenix",
+      "x": "PrensaFenix"
+    },
+    {
+      "club": "J.J. Urquiza",
+      "instagram": "jjurquizacaseros",
+      "x": "JJUrquiza"
+    },
+    {
+      "club": "Juventud Unida",
+      "instagram": "cdsjuprensa",
+      "x": "CDSJUPrensa"
+    },
+    {
+      "club": "Leones FC",
+      "instagram": "leonesderosariofc"
+    },
+    {
+      "club": "Mercedes",
+      "instagram": "clubmercedesoficial",
+      "x": "clubmercedesok"
+    },
+    {
+      "club": "Sacachispas",
+      "instagram": "sacachispasok",
+      "x": "SacachispasOK"
+    },
+    {
+      "club": "Sportivo Barracas",
+      "instagram": "clubsportivobarracas",
+      "x": "sbarracas"
+    },
+    {
+      "club": "Victoriano Arenas",
+      "instagram": "victorianoarenas1928",
+      "x": "CAVA_oficial"
     }
   ],
   "news": [
@@ -3545,12 +3711,26 @@
     "235502",
     "235501",
     "235499",
-    "235498"
+    "235498",
+    "235497",
+    "235495",
+    "235493",
+    "235492",
+    "235490",
+    "235489",
+    "235485",
+    "235482",
+    "235478",
+    "235476",
+    "235475",
+    "235473",
+    "235472",
+    "235469"
   ],
   "run": {
     "trigger": "push",
-    "id": "52887777833",
-    "completed": 1798684733272,
+    "id": "52888301582",
+    "completed": 1798684989741,
     "sections": 12
   }
 }
