@@ -1,6 +1,30 @@
 {
-  "updated": 1798731262021,
+  "updated": 1798733328718,
   "articles": [
+    {
+      "id": "ma:172293",
+      "link": "https://www.mundoascenso.com.ar/noticia/172293-benitez-es-nuevo-refuerzo-del-mate",
+      "club": "Argentino de Quilmes",
+      "title": "Benitez es nuevo refuerzo del mate",
+      "date": "2026-12-31",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172086",
+      "link": "https://www.mundoascenso.com.ar/noticia/172086-camano-es-nuevo-jugador-del-cervecero",
+      "club": "Quilmes",
+      "title": "Camaño es nuevo jugador del cervecero",
+      "date": "2026-12-23",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172089",
+      "link": "https://www.mundoascenso.com.ar/noticia/172089-dos-rescisiones-de-contrato-en-el-candombero",
+      "club": "San Telmo",
+      "title": "Dos rescisiones de contrato en el candombero",
+      "date": "2026-12-23",
+      "tags": "Baja"
+    },
     {
       "id": "ma:172288",
       "link": "https://www.mundoascenso.com.ar/noticia/172288-ferreyra-y-ojeda-son-nuevos-jugadores-del-celeste",
