@@ -437,7 +437,8 @@
       "market:1:gimnasia-y-tiro-salta-:baja:gabriel-diaz",
       "market:1:gimnasia-y-tiro-salta-:baja:juan-ignacio-capano-quilmes-",
       "market:1:patronato-parana-:baja:diego-diaz-union-de-santa-fe-",
-      "market:1:quilmes:alta:juan-ignacio-capano-gimnasia-y-tiro-salta-"
+      "market:1:quilmes:alta:juan-ignacio-capano-gimnasia-y-tiro-salta-",
+      "market:1:quilmes:alta:lautaro-laborie-sportivo-las-parejas-"
     ],
     "/mercado-de-pases/2027/primera-b/2": [
       "market:2:acassuso:alta:bautista-carboni-defensores-unidos-",
@@ -1191,59 +1192,61 @@
       "market:5:villa-mitre-bahia-blanca-:baja:jeronimo-almada-ferrocarril-midland-",
       "market:5:atenas-de-rio-cuarto:baja:alejo-mainero-san-martin-san-juan-",
       "market:5:costa-brava-gral-pico-:baja:mauro-ortiz-berazategui-",
-      "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-"
+      "market:5:olimpo-bahia-blanca-:alta:marco-gonzalez-dt-",
+      "market:5:sportivo-las-parejas:baja:lautaro-laborie-quilmes-"
     ]
   },
-  "updated": 1798685056599,
+  "updated": 1798685654090,
   "checks": {
-    "/mercado-de-pases/2027/primera-nacional/1": 432,
+    "/mercado-de-pases/2027/primera-nacional/1": 433,
     "/mercado-de-pases/2027/primera-b/2": 258,
     "/mercado-de-pases/2027/primera-c/3": 278,
     "/mercado-de-pases/2027/promocional-amateur/4": 34,
-    "/mercado-de-pases/2027/federal-a/5": 173,
-    "/": 34,
+    "/mercado-de-pases/2027/federal-a/5": 174,
+    "/": 33,
     "/categoria/primera-nacional/1": 23,
     "/categoria/primera-b/2": 19,
     "/categoria/primera-c/3": 27,
     "/categoria/promocional-amateur/4": 2,
     "/categoria/federal-a/5": 20,
     "/categoria/regional-amateur/6": 3,
-    "YouTube · Quilmes": 0,
     "YouTube · Chacarita Juniors": 0,
     "YouTube · Nueva Chicago": 2,
+    "YouTube · Quilmes": null,
+    "YouTube · Ferro Carril Oeste": 0,
     "YouTube · All Boys": 0,
     "YouTube · Deportivo Morón": 0,
-    "YouTube · Ferro Carril Oeste": 0,
-    "YouTube · Atlético de Rafaela": 0,
     "YouTube · Temperley": 0,
+    "YouTube · Atlético de Rafaela": 0,
     "YouTube · Almirante Brown": 0,
-    "YouTube · Patronato": null,
-    "YouTube · Gimnasia (Jujuy)": 0,
     "YouTube · Aldosivi": 0,
+    "YouTube · Gimnasia (Jujuy)": 0,
+    "YouTube · Patronato": 0,
     "YouTube · Güemes": null,
     "YouTube · Acassuso": 0,
     "YouTube · Atlanta": 0,
-    "YouTube · Villa San Carlos": null,
     "YouTube · Alvarado": 0,
+    "YouTube · Villa San Carlos": 0,
     "YouTube · Comunicaciones": 0,
-    "YouTube · Colegiales": 0,
-    "YouTube · San Martín (Burzaco)": 0,
+    "YouTube · San Martín (Burzaco)": null,
     "YouTube · Sportivo Italiano": 0,
-    "YouTube · Argentino (Monte Maíz)": null,
+    "YouTube · Colegiales": 0,
     "YouTube · Sol de América (Formosa)": 0,
+    "YouTube · Argentino (Monte Maíz)": 0,
     "YouTube · Camioneros": 0,
     "YouTube · Chaco For Ever": 0,
     "YouTube · Argentino de Quilmes": 0,
     "YouTube · Arsenal": 0,
     "YouTube · Real Pilar": 0,
-    "YouTube · Luján": null,
     "YouTube · Talleres (RE)": 0,
+    "YouTube · Luján": 0,
     "YouTube · Sportivo Belgrano (San Francisco)": null,
+    "YouTube · San Martín (Mendoza)": 0,
     "YouTube · Mitre (Posadas)": 0,
-    "YouTube · San Martín (Mendoza)": null,
     "YouTube · Deportivo Español": 0,
     "YouTube · Atlas": 0,
-    "Instagram y X · citas en Solo Ascenso": 0
+    "YouTube · Cañuelas": null,
+    "Instagram y X · citas en Solo Ascenso": 1
   },
   "accounts": [
     {
@@ -1750,7 +1753,9 @@
     },
     {
       "club": "Cañuelas",
-      "x": "CFC1911"
+      "x": "CFC1911",
+      "instagram": "cfc1911",
+      "youtube": "UCmAREy8azRFN8vNAXIo-VJQ"
     },
     {
       "club": "Central Ballester",
@@ -1815,9 +1820,57 @@
       "club": "Victoriano Arenas",
       "instagram": "victorianoarenas1928",
       "x": "CAVA_oficial"
+    },
+    {
+      "club": "Puerto Nuevo",
+      "instagram": "puertonuevooficial"
+    },
+    {
+      "club": "Estrella del Sur",
+      "instagram": "clubestrelladelsur.oficial"
+    },
+    {
+      "club": "Leandro N. Alem",
+      "instagram": "cdmalem"
     }
   ],
   "news": [
+    {
+      "id": "market:1:quilmes:alta:lautaro-laborie-sportivo-las-parejas-",
+      "source": "Solo Ascenso",
+      "title": "Lautaro Laborié (Sportivo Las Parejas)",
+      "club": "Quilmes",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/primera-nacional/1",
+      "detected": 1798685654090
+    },
+    {
+      "id": "market:5:sportivo-las-parejas:baja:lautaro-laborie-quilmes-",
+      "source": "Solo Ascenso",
+      "title": "Lautaro Laborié (Quilmes)",
+      "club": "Sportivo Las Parejas",
+      "tags": "Baja",
+      "link": "https://www.soloascenso.com.ar/mercado-de-pases/2027/federal-a/5",
+      "detected": 1798685654090
+    },
+    {
+      "id": "235607",
+      "club": "quilmes",
+      "title": "Quilmes sigue reforzándose y sumó otra cara nueva",
+      "tags": "Alta",
+      "link": "https://www.soloascenso.com.ar/notas/quilmes/quilmes-sigue-reforzandose-y-sumo-otra-cara-nueva/235607",
+      "source": "Solo Ascenso",
+      "detected": 1798685654090
+    },
+    {
+      "source": "Instagram",
+      "id": "Instagram:DhA4KSxmvh0",
+      "club": "Cipolletti",
+      "link": "https://www.instagram.com/p/DhA4KSxmvh0/",
+      "title": "Publicación citada en «Sorpresa en Cipolletti: Enríquez se va tras el ascenso»",
+      "tags": "Baja",
+      "detected": 1798685654090
+    },
     {
       "id": "market:1:gimnasia-y-tiro-salta-:baja:gabriel-diaz",
       "source": "Solo Ascenso",
@@ -3744,12 +3797,26 @@
     "235439",
     "235424",
     "235422",
-    "235421"
+    "235421",
+    "235607",
+    "235415",
+    "235381",
+    "235324",
+    "235322",
+    "235298",
+    "235167",
+    "234958",
+    "234798",
+    "234730",
+    "234293",
+    "235568",
+    "235567",
+    "235566"
   ],
   "run": {
     "trigger": "push",
-    "id": "52888496702",
-    "completed": 1798685082603,
+    "id": "52889717832",
+    "completed": 1798685680835,
     "sections": 12
   }
 }
