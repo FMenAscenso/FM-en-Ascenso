@@ -1,5 +1,5 @@
 {
-  "updated": 1798694987287,
+  "updated": 1798696825989,
   "articles": [
     {
       "id": "ma:172288",
@@ -295,6 +295,14 @@
       "club": "Nueva Chicago",
       "title": "Ghigliazza es nuevo jugador del torito",
       "date": "2026-12-30",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172231",
+      "link": "https://www.mundoascenso.com.ar/noticia/172231-correa-es-refuerzo-del-tricolor",
+      "club": "Almagro",
+      "title": "Correa es refuerzo del tricolor",
+      "date": "2026-12-29",
       "tags": "Alta"
     }
   ]
