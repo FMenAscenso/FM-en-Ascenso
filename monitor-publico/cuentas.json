@@ -503,7 +503,9 @@
   },
   {
     "club": "Cañuelas",
-    "x": "CFC1911"
+    "x": "CFC1911",
+    "instagram": "cfc1911",
+    "youtube": "UCmAREy8azRFN8vNAXIo-VJQ"
   },
   {
     "club": "Central Ballester",
@@ -568,5 +570,17 @@
     "club": "Victoriano Arenas",
     "instagram": "victorianoarenas1928",
     "x": "CAVA_oficial"
+  },
+  {
+    "club": "Puerto Nuevo",
+    "instagram": "puertonuevooficial"
+  },
+  {
+    "club": "Estrella del Sur",
+    "instagram": "clubestrelladelsur.oficial"
+  },
+  {
+    "club": "Leandro N. Alem",
+    "instagram": "cdmalem"
   }
 ]
