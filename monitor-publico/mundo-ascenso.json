@@ -1,5 +1,5 @@
 {
-  "updated": 1798807975909,
+  "updated": 1798815642688,
   "articles": [
     {
       "id": "ma:172307",
@@ -672,6 +672,14 @@
       "title": "Panorama funebrero: Continuidad de Rondina y pretemporada en Mar del Plata",
       "date": "2026-12-17",
       "tags": "Renovación · Baja"
+    },
+    {
+      "id": "ma:172161",
+      "link": "https://www.mundoascenso.com.ar/noticia/172161-primeras-incorporaciones-del-lechero",
+      "club": "Leandro N. Alem",
+      "title": "Primeras incorporaciones del lechero",
+      "date": "2026-12-27",
+      "tags": "Alta"
     }
   ]
 }
