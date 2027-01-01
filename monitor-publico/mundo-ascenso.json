@@ -1,5 +1,5 @@
 {
-  "updated": 1798788811134,
+  "updated": 1798790588184,
   "articles": [
     {
       "id": "ma:172307",
@@ -591,6 +591,22 @@
       "club": "Deportivo Laferrere",
       "title": "Real regresa al verde",
       "date": "2026-12-28",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172313",
+      "link": "https://www.mundoascenso.com.ar/noticia/172313-otro-goleador-que-vuelve-a-casa",
+      "club": "Deportivo Maipú",
+      "title": "Otro goleador que vuelve a casa",
+      "date": "2026-12-31",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172178",
+      "link": "https://www.mundoascenso.com.ar/noticia/172178-villa-san-carlos-sigue-apostando-al-semillero-axel-almeida-firmo-su-primer-contrato-profesional",
+      "club": "Villa San Carlos",
+      "title": "Villa San Carlos sigue apostando al semillero: Axel Almeida firmó su primer contrato profesional",
+      "date": "2026-12-27",
       "tags": "Alta"
     }
   ]
