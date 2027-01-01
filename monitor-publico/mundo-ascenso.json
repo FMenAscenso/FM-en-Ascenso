@@ -1,5 +1,5 @@
 {
-  "updated": 1798772581761,
+  "updated": 1798774628223,
   "articles": [
     {
       "id": "ma:172307",
@@ -560,6 +560,14 @@
       "title": "Cinco renovaciones de cara al 2027",
       "date": "2026-12-24",
       "tags": "Renovación"
+    },
+    {
+      "id": "ma:171952",
+      "link": "https://www.mundoascenso.com.ar/noticia/171952-llego-el-tercero-al-negro",
+      "club": "Chaco For Ever",
+      "title": "Llegó el tercero al negro",
+      "date": "2026-12-16",
+      "tags": "Alta"
     }
   ]
 }
