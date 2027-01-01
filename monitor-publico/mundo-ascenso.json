@@ -1,6 +1,22 @@
 {
-  "updated": 1798815642688,
+  "updated": 1798817812300,
   "articles": [
+    {
+      "id": "ma:172317",
+      "link": "https://www.mundoascenso.com.ar/noticia/172317-llegaron-los-refuerzos-al-gallito",
+      "club": "Deportivo Morón",
+      "title": "Llegaron los refuerzos al gallito",
+      "date": "2027-01-01",
+      "tags": "Alta · Cesión"
+    },
+    {
+      "id": "ma:172318",
+      "link": "https://www.mundoascenso.com.ar/noticia/172318-pollacchi-se-va-al-melgar-de-peru",
+      "club": "San Telmo",
+      "title": "Pollacchi se va al Melgar de Perú",
+      "date": "2027-01-01",
+      "tags": "Baja · Cesión · Renovación"
+    },
     {
       "id": "ma:172307",
       "link": "https://www.mundoascenso.com.ar/noticia/172307-comunicado-oficial-bajas-confirmadas",
