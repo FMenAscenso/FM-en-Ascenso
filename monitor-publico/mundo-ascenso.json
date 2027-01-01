@@ -1,5 +1,5 @@
 {
-  "updated": 1798804648164,
+  "updated": 1798806362897,
   "articles": [
     {
       "id": "ma:172307",
@@ -655,6 +655,14 @@
       "club": "Nueva Chicago",
       "title": "Carrizo firmó primer contrato",
       "date": "2026-12-23",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171998",
+      "link": "https://www.mundoascenso.com.ar/noticia/171998-dos-firmas-de-primer-contrato-en-el-funebrero",
+      "club": "Chacarita Juniors",
+      "title": "Dos firmas de primer contrato en el funebrero",
+      "date": "2026-12-18",
       "tags": "Alta"
     }
   ]
