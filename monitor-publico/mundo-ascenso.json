@@ -1,5 +1,5 @@
 {
-  "updated": 1798781548677,
+  "updated": 1798783334205,
   "articles": [
     {
       "id": "ma:172307",
@@ -567,6 +567,30 @@
       "club": "Chaco For Ever",
       "title": "Llegó el tercero al negro",
       "date": "2026-12-16",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172004",
+      "link": "https://www.mundoascenso.com.ar/noticia/172004-mauro-colo-frattini-es-nuevo-jugador-del-villero",
+      "club": "Deportivo Laferrere",
+      "title": "Mauro \"colo\" Frattini es nuevo jugador del Villero",
+      "date": "2026-12-19",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172144",
+      "link": "https://www.mundoascenso.com.ar/noticia/172144-dos-firmas-de-primer-contrato-en-el-verde",
+      "club": "Deportivo Laferrere",
+      "title": "Dos firmas de primer contrato en el verde",
+      "date": "2026-12-26",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172191",
+      "link": "https://www.mundoascenso.com.ar/noticia/172191-real-regresa-al-verde",
+      "club": "Deportivo Laferrere",
+      "title": "Real regresa al verde",
+      "date": "2026-12-28",
       "tags": "Alta"
     }
   ]
