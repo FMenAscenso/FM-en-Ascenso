@@ -1,5 +1,5 @@
 {
-  "updated": 1798794271061,
+  "updated": 1798795953500,
   "articles": [
     {
       "id": "ma:172307",
@@ -623,6 +623,38 @@
       "club": "Flandria",
       "title": "Cuatro firmas de primer contrato",
       "date": "2026-12-13",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171659",
+      "link": "https://www.mundoascenso.com.ar/noticia/171659-dos-firmas-de-primer-contrato-en-el-torito",
+      "club": "Nueva Chicago",
+      "title": "Dos firmas de primer contrato en el torito",
+      "date": "2026-11-27",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171661",
+      "link": "https://www.mundoascenso.com.ar/noticia/171661-rivadeneira-firmo-primer-contrato",
+      "club": "Nueva Chicago",
+      "title": "Rivadeneira firmó primer contrato",
+      "date": "2026-11-27",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171655",
+      "link": "https://www.mundoascenso.com.ar/noticia/171655-leonel-ortiz-firmo-su-primer-contrato-con-el-torito",
+      "club": "Nueva Chicago",
+      "title": "Leonel Ortíz firmó su primer contrato con el Torito",
+      "date": "2026-11-27",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172060",
+      "link": "https://www.mundoascenso.com.ar/noticia/172060-carrizo-firmo-primer-contrato",
+      "club": "Nueva Chicago",
+      "title": "Carrizo firmó primer contrato",
+      "date": "2026-12-24",
       "tags": "Alta"
     }
   ]
