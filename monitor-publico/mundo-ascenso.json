@@ -1,5 +1,5 @@
 {
-  "updated": 1798790588184,
+  "updated": 1798792485770,
   "articles": [
     {
       "id": "ma:172307",
@@ -607,6 +607,14 @@
       "club": "Villa San Carlos",
       "title": "Villa San Carlos sigue apostando al semillero: Axel Almeida firmó su primer contrato profesional",
       "date": "2026-12-27",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:172215",
+      "link": "https://www.mundoascenso.com.ar/noticia/172215-llega-un-delantero-al-furgon",
+      "club": "UAI Urquiza",
+      "title": "Llega un delantero al Furgón",
+      "date": "2026-12-29",
       "tags": "Alta"
     }
   ]
