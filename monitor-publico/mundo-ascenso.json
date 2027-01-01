@@ -1,5 +1,5 @@
 {
-  "updated": 1798792485770,
+  "updated": 1798794232279,
   "articles": [
     {
       "id": "ma:172307",
@@ -615,6 +615,14 @@
       "club": "UAI Urquiza",
       "title": "Llega un delantero al Furgón",
       "date": "2026-12-29",
+      "tags": "Alta"
+    },
+    {
+      "id": "ma:171895",
+      "link": "https://www.mundoascenso.com.ar/noticia/171895-cuatro-firmas-de-primer-contrato",
+      "club": "Flandria",
+      "title": "Cuatro firmas de primer contrato",
+      "date": "2026-12-13",
       "tags": "Alta"
     }
   ]
